@@ -1,0 +1,2009 @@
+{
+ "config": {
+  "chunker": "fixed512_o15",
+  "mode": "hybrid_rerank",
+  "embedder": "bge-small",
+  "reranker": "minilm-ce",
+  "depth": 10
+ },
+ "rows": [
+  {
+   "id": "exac01",
+   "type": "exact_term",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-query#7",
+    "runtime-config-query#9",
+    "explicit-joins#0",
+    "runtime-config-query#8",
+    "runtime-config-query#10",
+    "explicit-joins#3",
+    "runtime-config-statistics#0",
+    "sql-explain#3",
+    "sql-explain#7",
+    "runtime-config-query#6"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0747
+  },
+  {
+   "id": "exac02",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "runtime-config-resource#2",
+    "sql-prepare-transaction#1",
+    "hot-standby#6",
+    "sql-prepare-transaction#0",
+    "runtime-config-locks#1",
+    "sql-commit-prepared#0",
+    "sql-rollback-prepared#0",
+    "runtime-config-locks#0",
+    "routine-vacuuming#10",
+    "routine-vacuuming#8"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0489
+  },
+  {
+   "id": "exac03",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "runtime-config-client#4",
+    "applevel-consistency#1",
+    "sql-set-transaction#2",
+    "transaction-iso#7",
+    "sql-set-transaction#3",
+    "applevel-consistency#0",
+    "transaction-iso#6",
+    "transaction-iso#9",
+    "transaction-iso#0",
+    "sql-set-transaction#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.16666666666666666,
+    "ndcg@10": 0.3562071871080222
+   },
+   "latency_s": 0.0492
+  },
+  {
+   "id": "exac04",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "backup-dump#4",
+    "populate#3",
+    "backup-dump#3",
+    "warm-standby#2",
+    "continuous-archiving#5",
+    "continuous-archiving#18",
+    "continuous-archiving#13",
+    "continuous-archiving#6",
+    "continuous-archiving#15",
+    "continuous-archiving#4"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.046
+  },
+  {
+   "id": "exac05",
+   "type": "exact_term",
+   "split": "dev",
+   "ranked": [
+    "queries-limit#0",
+    "using-explain#25",
+    "queries-with#6",
+    "sql-select#18",
+    "queries-union#0",
+    "sql-select#24",
+    "sql-select#5",
+    "runtime-config-resource#8",
+    "using-explain#7",
+    "explicit-joins#3"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "exac06",
+   "type": "exact_term",
+   "split": "dev",
+   "ranked": [
+    "sql-dropview#0",
+    "sql-comment#2",
+    "sql-createpolicy#6",
+    "sql-comment#0",
+    "sql-droptsdictionary#0",
+    "sql-droptsparser#0",
+    "sql-comment#3",
+    "sql-comment#4",
+    "sql-droptstemplate#0",
+    "sql-dropprocedure#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.25,
+    "ndcg@10": 0.43067655807339306
+   },
+   "latency_s": 0.0456
+  },
+  {
+   "id": "exac07",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "sql-truncate#1",
+    "sql-truncate#0",
+    "sql-vacuum#3",
+    "sql-truncate#2",
+    "sql-revoke#3",
+    "sql-revoke#2",
+    "ddl-depend#0",
+    "sql-dropindex#0",
+    "sql-dropextension#0",
+    "sql-dropconversion#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.6309297535714575
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "exac08",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "backup-file#1",
+    "continuous-archiving#11",
+    "continuous-archiving#8",
+    "continuous-archiving#9",
+    "continuous-archiving#10",
+    "continuous-archiving#0",
+    "continuous-archiving#12",
+    "runtime-config-developer#5",
+    "checksums#0",
+    "runtime-config-developer#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0467
+  },
+  {
+   "id": "exac09",
+   "type": "exact_term",
+   "split": "test",
+   "ranked": [
+    "sql-createlanguage#0",
+    "sql-createfunction#0",
+    "sql-createprocedure#0",
+    "sql-createtransform#0",
+    "sql-createfunction#1",
+    "sql-createlanguage#2",
+    "sql-droplanguage#0",
+    "sql-altertsdictionary#0",
+    "sql-createlanguage#1",
+    "sql-altertsconfig#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "exac10",
+   "type": "exact_term",
+   "split": "dev",
+   "ranked": [
+    "sql-set-role#0",
+    "sql-set-role#1",
+    "sql-alterrole#1",
+    "sql-createrole#4",
+    "sql-alterrole#2",
+    "sql-grant#4",
+    "sql-createrole#1",
+    "runtime-config-client#10",
+    "sql-alterrole#0",
+    "sql-set-session-authorization#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "look01",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "runtime-config-client#15",
+    "runtime-config-client#17",
+    "sql-load#0",
+    "runtime-config-replication#1",
+    "runtime-config-client#14",
+    "sql-createextension#1",
+    "runtime-config-client#16",
+    "runtime-config-file-locations#0",
+    "runtime-config-wal#11",
+    "runtime-config-file-locations#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "look02",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "sql-call#0",
+    "sql-createprocedure#1",
+    "sql-createfunction#8",
+    "sql-dropprocedure#0",
+    "sql-dropprocedure#1",
+    "sql-createprocedure#0",
+    "sql-createprocedure#4",
+    "sql-alterprocedure#0",
+    "sql-alterprocedure#1",
+    "sql-createprocedure#3"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0457
+  },
+  {
+   "id": "look03",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-alterlargeobject#0",
+    "ddl-alter#0",
+    "sql-alterstatistics#0",
+    "sql-alterdefaultprivileges#1",
+    "sql-altertable#5",
+    "sql-alterpublication#0",
+    "sql-alterextension#0",
+    "sql-altersequence#0",
+    "sql-altercollation#1",
+    "sql-alterextension#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "look04",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "sql-alterstatistics#0",
+    "ddl-schemas#3",
+    "ddl-priv#2",
+    "ddl-priv#3",
+    "ddl-priv#1",
+    "sql-createextension#0",
+    "sql-createstatistics#0",
+    "sql-createextension#1",
+    "sql-dropstatistics#0",
+    "sql-grant#5"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0468
+  },
+  {
+   "id": "look05",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-altersequence#3",
+    "sql-grant#7",
+    "sql-alterdomain#2",
+    "sql-alterforeigntable#5",
+    "sql-createtable#29",
+    "sql-createfunction#11",
+    "sql-createdomain#2",
+    "sql-createdomain#1",
+    "sql-altertype#4",
+    "sql-dropdomain#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0462
+  },
+  {
+   "id": "look06",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "runtime-config-wal#12",
+    "wal-configuration#7",
+    "runtime-config-replication#10",
+    "monitoring-stats#38",
+    "runtime-config-wal#16",
+    "runtime-config-wal#15",
+    "runtime-config-logging#14",
+    "monitoring-stats#23",
+    "runtime-config-wal#17",
+    "runtime-config-wal#11"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "look07",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-reindex#6",
+    "sql-reindex#1",
+    "sql-reindex#3",
+    "sql-dropindex#0",
+    "sql-createindex#8",
+    "sql-reindex#0",
+    "sql-createindex#6",
+    "sql-createindex#7",
+    "sql-reindex#4",
+    "transaction-iso#7"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.25,
+    "ndcg@10": 0.43067655807339306
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "look08",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "sql-importforeignschema#0",
+    "sql-importforeignschema#1",
+    "sql-createforeigntable#0",
+    "sql-alterforeigntable#3",
+    "sql-createforeigntable#4",
+    "sql-createforeigndatawrapper#0",
+    "sql-createforeigntable#1",
+    "ddl-foreign-data#0",
+    "sql-createschema#1",
+    "sql-createschema#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0463
+  },
+  {
+   "id": "look09",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-file-locations#1",
+    "runtime-config-file-locations#0",
+    "config-setting#5",
+    "config-setting#4",
+    "config-setting#6",
+    "config-setting#2",
+    "sql-altersystem#0",
+    "runtime-config-preset#0",
+    "wal-configuration#0",
+    "continuous-archiving#11"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "look10",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "indexes-ordering#0",
+    "indexes-types#0",
+    "indexes-unique#0",
+    "sql-select#22",
+    "sql-createindex#3",
+    "sql-createindex#9",
+    "sql-select#23",
+    "sql-createindex#4",
+    "routine-reindex#0",
+    "indexes-ordering#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0455
+  },
+  {
+   "id": "look11",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "ddl-schemas#5",
+    "ddl-schemas#3",
+    "ddl-priv#4",
+    "sql-alterdefaultprivileges#1",
+    "ddl-schemas#6",
+    "ddl-schemas#4",
+    "sql-createschema#1",
+    "ddl-priv#2",
+    "sql-createextension#0",
+    "sql-createfunction#10"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0463
+  },
+  {
+   "id": "look12",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-createopclass#2",
+    "sql-alteropfamily#2",
+    "sql-createopclass#0",
+    "sql-createopfamily#0",
+    "sql-createopclass#1",
+    "sql-createopclass#3",
+    "sql-alteropclass#0",
+    "sql-dropopclass#0",
+    "sql-createoperator#3",
+    "sql-createoperator#2"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0454
+  },
+  {
+   "id": "look13",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-createprocedure#0",
+    "sql-createfunction#0",
+    "sql-createview#4",
+    "sql-alterprocedure#0",
+    "sql-alterprocedure#1",
+    "sql-alterprocedure#2",
+    "sql-createrule#0",
+    "sql-createprocedure#2",
+    "sql-grant#3",
+    "sql-reassign-owned#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0455
+  },
+  {
+   "id": "look14",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-creatematerializedview#1",
+    "sql-createpublication#1",
+    "sql-creatematerializedview#0",
+    "sql-createview#0",
+    "sql-refreshmaterializedview#0",
+    "sql-createview#7",
+    "sql-dropmaterializedview#0",
+    "sql-altermaterializedview#0",
+    "queries-with#7",
+    "sql-createview#2"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.046
+  },
+  {
+   "id": "look15",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-createschema#1",
+    "sql-createschema#0",
+    "ddl-schemas#5",
+    "sql-createfunction#10",
+    "sql-createextension#0",
+    "ddl-schemas#1",
+    "ddl-schemas#3",
+    "sql-alterdefaultprivileges#1",
+    "ddl-schemas#2",
+    "ddl-schemas#4"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0442
+  },
+  {
+   "id": "look16",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-drop-owned#0",
+    "sql-droprole#0",
+    "sql-reassign-owned#0",
+    "sql-grant#5",
+    "sql-alterdefaultprivileges#2",
+    "sql-grant#4",
+    "sql-set-role#1",
+    "ddl-priv#0",
+    "sql-createrole#1",
+    "sql-alterdefaultprivileges#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.046
+  },
+  {
+   "id": "look17",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-prepare-transaction#0",
+    "sql-commit-prepared#0",
+    "sql-prepare-transaction#1",
+    "sql-rollback-prepared#0",
+    "hot-standby#1",
+    "sql-listen#0",
+    "sql-notify#0",
+    "sql-prepare#0",
+    "sql-notify#2",
+    "sql-createrule#3"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "look18",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "mvcc-caveats#0",
+    "explicit-locking#0",
+    "hot-standby#8",
+    "mvcc-intro#0",
+    "sql-createeventtrigger#1",
+    "hot-standby#1",
+    "runtime-config-logging#15",
+    "runtime-config-logging#14",
+    "sql-createfunction#5",
+    "sql-truncate#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "look19",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "sql-refreshmaterializedview#0",
+    "sql-creatematerializedview#0",
+    "explicit-locking#2",
+    "sql-dropmaterializedview#0",
+    "sql-creatematerializedview#1",
+    "sql-altermaterializedview#0",
+    "sql-reindex#6",
+    "sql-dropindex#0",
+    "sql-createindex#7",
+    "sql-createindex#6"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0462
+  },
+  {
+   "id": "look20",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "runtime-config-client#2",
+    "sql-alterdatabase#1",
+    "sql-alterdatabase#0",
+    "runtime-config-client#3",
+    "sql-createdatabase#3",
+    "sql-altertable#10",
+    "sql-createtablespace#0",
+    "sql-altertable#17",
+    "sql-alterindex#0",
+    "sql-altertablespace#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0467
+  },
+  {
+   "id": "look21",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "ddl-system-columns#1",
+    "sql-prepare-transaction#1",
+    "sql-prepare-transaction#0",
+    "routine-vacuuming#11",
+    "sql-set-transaction#0",
+    "sql-merge#8",
+    "ddl-system-columns#0",
+    "transaction-iso#4",
+    "wal-async-commit#0",
+    "ddl-rowsecurity#8"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.3333333333333333
+   },
+   "latency_s": 0.0463
+  },
+  {
+   "id": "look22",
+   "type": "lookup",
+   "split": "dev",
+   "ranked": [
+    "sql-altertable#9",
+    "runtime-config-client#4",
+    "sql-altertable#8",
+    "sql-createtrigger#5",
+    "sql-createtrigger#2",
+    "sql-createtrigger#6",
+    "sql-createtrigger#1",
+    "sql-createtrigger#0",
+    "sql-createeventtrigger#0",
+    "sql-createtrigger#9"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0463
+  },
+  {
+   "id": "look23",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "ddl-identity-columns#1",
+    "sql-createindex#1",
+    "indexes-unique#0",
+    "sql-createtable#29",
+    "sql-createtable#28",
+    "sql-insert#3",
+    "ddl-identity-columns#0",
+    "sql-createtable#13",
+    "ddl-system-columns#0",
+    "sql-altertable#4"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "look24",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "runtime-config-wal#9",
+    "wal-internals#0",
+    "wal-configuration#3",
+    "runtime-config-preset#2",
+    "wal-configuration#2",
+    "runtime-config-replication#2",
+    "continuous-archiving#1",
+    "continuous-archiving#6",
+    "continuous-archiving#4",
+    "continuous-archiving#10"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "look25",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "routine-vacuuming#11",
+    "routine-vacuuming#10",
+    "sql-lock#1",
+    "sql-lock#2",
+    "hot-standby#1",
+    "sql-set-transaction#0",
+    "transaction-iso#8",
+    "sql-prepare-transaction#0",
+    "transaction-iso#4",
+    "sql-lock#3"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0459
+  },
+  {
+   "id": "look26",
+   "type": "lookup",
+   "split": "test",
+   "ranked": [
+    "sql-createdatabase#4",
+    "multibyte#3",
+    "sql-createdatabase#1",
+    "sql-createdatabase#0",
+    "sql-createdatabase#5",
+    "sql-createdatabase#3",
+    "sql-copy#7",
+    "multibyte#4",
+    "backup-dump#1",
+    "sql-createconversion#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0458
+  },
+  {
+   "id": "nume01",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-connection#0",
+    "sql-alterdatabase#1",
+    "runtime-config-logging#10",
+    "runtime-config-resource#13",
+    "runtime-config-locks#1",
+    "sql-createindex#10",
+    "transaction-iso#0",
+    "mvcc-intro#0",
+    "runtime-config-connection#1",
+    "runtime-config-client#6"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0462
+  },
+  {
+   "id": "nume02",
+   "type": "numeric",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-query#4",
+    "runtime-config-query#5",
+    "runtime-config-query#6",
+    "runtime-config-query#3",
+    "using-explain#1",
+    "using-explain#4",
+    "using-explain#2",
+    "sql-explain#0",
+    "using-explain#7",
+    "transaction-iso#10"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.4306765580733931
+   },
+   "latency_s": 0.046
+  },
+  {
+   "id": "nume03",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-preset#1",
+    "runtime-config-preset#0",
+    "runtime-config-resource#6",
+    "runtime-config-resource#2",
+    "runtime-config-connection#2",
+    "runtime-config-resource#5",
+    "runtime-config-resource#0",
+    "runtime-config-preset#2",
+    "runtime-config-resource#14",
+    "runtime-config-logging#13"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.046
+  },
+  {
+   "id": "nume04",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-locks#1",
+    "explicit-locking#5",
+    "sql-select#24",
+    "sql-select#25",
+    "runtime-config-locks#0",
+    "sql-select#26",
+    "sql-lock#1",
+    "sql-lock#0",
+    "explicit-locking#3",
+    "transaction-iso#10"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "nume05",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-wal#8",
+    "wal-configuration#1",
+    "wal-configuration#2",
+    "runtime-config-wal#9",
+    "wal-configuration#0",
+    "runtime-config-resource#11",
+    "sql-checkpoint#0",
+    "runtime-config-wal#16",
+    "runtime-config-wal#17",
+    "continuous-archiving#9"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "nume06",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "sql-notify#2",
+    "sql-listen#1",
+    "sql-notify#1",
+    "sql-notify#0",
+    "sql-unlisten#0",
+    "runtime-config-resource#9",
+    "sql-listen#0",
+    "monitoring-stats#16",
+    "monitoring-stats#20",
+    "monitoring-stats#18"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0463
+  },
+  {
+   "id": "nume07",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "sql-altersequence#1",
+    "sql-createsequence#0",
+    "sql-createsequence#1",
+    "sql-altersequence#0",
+    "sql-altersequence#2",
+    "sql-createsequence#2",
+    "sql-createsequence#3",
+    "ddl-default#0",
+    "sql-insert#8",
+    "sql-createtable#13"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "nume08",
+   "type": "numeric",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-logging#8",
+    "runtime-config-wal#8",
+    "runtime-config-logging#10",
+    "wal-configuration#1",
+    "runtime-config-logging#14",
+    "runtime-config-logging#6",
+    "runtime-config-wal#7",
+    "runtime-config-logging#15",
+    "runtime-config-logging#7",
+    "warm-standby#9"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0447
+  },
+  {
+   "id": "nume09",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-client#9",
+    "runtime-config-preset#0",
+    "sql-copy#11",
+    "sql-createtype#11",
+    "runtime-config-preset#1",
+    "sql-createtype#1",
+    "sql-createtype#6",
+    "sql-createtype#8",
+    "sql-altertype#4",
+    "config-setting#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.16666666666666666,
+    "ndcg@10": 0.3562071871080222
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "nume10",
+   "type": "numeric",
+   "split": "dev",
+   "ranked": [
+    "sql-fetch#2",
+    "queries-limit#0",
+    "sql-select#23",
+    "sql-values#0",
+    "sql-select#24",
+    "sql-fetch#0",
+    "sql-fetch#1",
+    "sql-move#0",
+    "sql-select#2",
+    "sql-select#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.8868528072345416
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "nume11",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "sql-vacuum#4",
+    "sql-analyze#0",
+    "runtime-config-resource#4",
+    "runtime-config-client#9",
+    "runtime-config-resource#10",
+    "runtime-config-resource#9",
+    "runtime-config-client#7",
+    "routine-vacuuming#8",
+    "runtime-config-autovacuum#1",
+    "monitoring-stats#27"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0443
+  },
+  {
+   "id": "nume12",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-client#8",
+    "runtime-config-client#7",
+    "routine-vacuuming#12",
+    "routine-vacuuming#7",
+    "routine-vacuuming#8",
+    "runtime-config-autovacuum#2",
+    "sql-vacuum#1",
+    "routine-vacuuming#14",
+    "routine-vacuuming#11",
+    "routine-vacuuming#6"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0447
+  },
+  {
+   "id": "nume13",
+   "type": "numeric",
+   "split": "test",
+   "ranked": [
+    "runtime-config-wal#9",
+    "runtime-config-replication#3",
+    "wal-configuration#3",
+    "wal-configuration#2",
+    "runtime-config-wal#8",
+    "populate#2",
+    "wal-configuration#0",
+    "wal-configuration#1",
+    "wal-configuration#4",
+    "runtime-config-replication#8"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.14285714285714285,
+    "ndcg@10": 0.3333333333333333
+   },
+   "latency_s": 0.0443
+  },
+  {
+   "id": "nume14",
+   "type": "numeric",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-developer#1",
+    "runtime-config-developer#0",
+    "runtime-config-resource#6",
+    "runtime-config-query#6",
+    "wal-reliability#2",
+    "runtime-config-resource#0",
+    "runtime-config-client#13",
+    "runtime-config-resource#5",
+    "runtime-config-resource#12",
+    "wal-reliability#1"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.6309297535714575
+   },
+   "latency_s": 0.0442
+  },
+  {
+   "id": "nume15",
+   "type": "numeric",
+   "split": "dev",
+   "ranked": [
+    "runtime-config-autovacuum#2",
+    "routine-vacuuming#8",
+    "runtime-config-client#7",
+    "routine-vacuuming#13",
+    "runtime-config-autovacuum#0",
+    "routine-vacuuming#9",
+    "runtime-config-resource#4",
+    "routine-vacuuming#7",
+    "runtime-config-autovacuum#1",
+    "routine-vacuuming#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.3010299956639813
+   },
+   "latency_s": 0.0447
+  },
+  {
+   "id": "para01",
+   "type": "paraphrase",
+   "split": "dev",
+   "ranked": [
+    "queries-union#0",
+    "sql-select#14",
+    "ddl-schemas#0",
+    "sql-createfunction#8",
+    "queries-with#7",
+    "sql-explain#7",
+    "config-setting#5",
+    "sql-altersubscription#2",
+    "transaction-iso#4",
+    "wal-internals#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "latency_s": 0.0443
+  },
+  {
+   "id": "para02",
+   "type": "paraphrase",
+   "split": "dev",
+   "ranked": [
+    "applevel-consistency#1",
+    "sql-set-constraints#0",
+    "runtime-config-replication#7",
+    "applevel-consistency#0",
+    "sql-altertable#8",
+    "sql-lock#1",
+    "runtime-config-statistics#0",
+    "ddl-depend#0",
+    "ddl-schemas#2",
+    "sql-createtable#28"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0453
+  },
+  {
+   "id": "para03",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-createforeigntable#2",
+    "queries-select-lists#1",
+    "ddl-system-columns#0",
+    "sql-createtable#11",
+    "ddl-basics#0",
+    "ddl-basics#1",
+    "sql-select#17",
+    "ddl-schemas#1",
+    "sql-createfunction#2",
+    "sql-createsequence#2"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0446
+  },
+  {
+   "id": "para04",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-createfunction#8",
+    "sql-syntax-calling-funcs#0",
+    "sql-call#0",
+    "sql-createfunction#1",
+    "sql-dropfunction#0",
+    "sql-createaggregate#10",
+    "sql-alterfunction#1",
+    "sql-createfunction#5",
+    "sql-syntax-calling-funcs#2",
+    "sql-dropprocedure#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0467
+  },
+  {
+   "id": "para05",
+   "type": "paraphrase",
+   "split": "dev",
+   "ranked": [
+    "routine-vacuuming#3",
+    "ddl-generated-columns#0",
+    "sql-copy#7",
+    "routine-vacuuming#1",
+    "diskusage#0",
+    "planner-stats#2",
+    "runtime-config-query#6",
+    "routine-vacuuming#0",
+    "sql-vacuum#0",
+    "sql-analyze#2"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309297535714575
+   },
+   "latency_s": 0.0444
+  },
+  {
+   "id": "para06",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-selectinto#0",
+    "sql-selectinto#1",
+    "sql-createtableas#2",
+    "ddl-priv#2",
+    "wal-internals#0",
+    "diskusage#1",
+    "sql-createtablespace#0",
+    "monitoring-stats#17",
+    "sql-createtablespace#1",
+    "monitoring-stats#19"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.6309297535714575
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "para07",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-createlanguage#0",
+    "sql-droplanguage#0",
+    "sql-alterlanguage#0",
+    "sql-createlanguage#2",
+    "sql-grant#5",
+    "sql-createextension#0",
+    "sql-createlanguage#1",
+    "ddl-priv#3",
+    "sql-createextension#1",
+    "sql-do#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0462
+  },
+  {
+   "id": "para08",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "runtime-config-logging#10",
+    "runtime-config-wal#2",
+    "runtime-config-connection#4",
+    "warm-standby-failover#0",
+    "sql-notify#1",
+    "runtime-config-connection#3",
+    "sql-listen#0",
+    "monitoring-stats#21",
+    "monitoring-stats#19",
+    "monitoring#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "para09",
+   "type": "paraphrase",
+   "split": "dev",
+   "ranked": [
+    "sql-createsubscription#3",
+    "sql-prepare-transaction#0",
+    "sql-commit-prepared#0",
+    "hot-standby#1",
+    "sql-prepare-transaction#1",
+    "sql-notify#2",
+    "runtime-config-resource#2",
+    "routine-vacuuming#8",
+    "sql-createsequence#2",
+    "warm-standby#10"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.14285714285714285,
+    "ndcg@10": 0.3333333333333333
+   },
+   "latency_s": 0.0459
+  },
+  {
+   "id": "para10",
+   "type": "paraphrase",
+   "split": "dev",
+   "ranked": [
+    "sql-truncate#0",
+    "sql-droptable#0",
+    "sql-alterforeigntable#1",
+    "populate#1",
+    "ddl-depend#0",
+    "ddl-constraints#8",
+    "sql-truncate#1",
+    "sql-delete#0",
+    "ddl-constraints#6",
+    "ddl-constraints#7"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0461
+  },
+  {
+   "id": "para11",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "transaction-iso#5",
+    "populate#4",
+    "populate#3",
+    "sql-select#18",
+    "explicit-locking#6",
+    "monitoring-stats#28",
+    "sql-declare#2",
+    "ddl-depend#1",
+    "queries-select-lists#2",
+    "runtime-config-logging#17"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "latency_s": 0.0459
+  },
+  {
+   "id": "para12",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-altersubscription#3",
+    "sql-createsubscription#0",
+    "sql-createpublication#2",
+    "sql-altersubscription#2",
+    "runtime-config-replication#0",
+    "sql-createsubscription#4",
+    "runtime-config-replication#11",
+    "runtime-config-replication#1",
+    "applevel-consistency#1",
+    "runtime-config-replication#6"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "latency_s": 0.0461
+  },
+  {
+   "id": "para13",
+   "type": "paraphrase",
+   "split": "test",
+   "ranked": [
+    "sql-grant#4",
+    "sql-createrole#1",
+    "runtime-config-client#10",
+    "sql-revoke#2",
+    "sql-alterrole#2",
+    "sql-createrole#0",
+    "sql-alterrole#0",
+    "ddl-rowsecurity#1",
+    "sql-alterprocedure#0",
+    "ddl-identity-columns#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "latency_s": 0.0456
+  },
+  {
+   "id": "two_01",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "runtime-config-compatible#3",
+    "config-setting#2",
+    "sql-altersystem#0",
+    "sql-alterdatabase#1",
+    "sql-alterrole#0",
+    "sql-altersubscription#2",
+    "sql-alterrole#1",
+    "sql-alterprocedure#0",
+    "sql-alterfunction#0",
+    "sql-altertable#9"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "two_02",
+   "type": "two_passage",
+   "split": "dev",
+   "ranked": [
+    "ddl-priv#7",
+    "sql-set-role#0",
+    "sql-grant#5",
+    "sql-revoke#2",
+    "ddl-priv#6",
+    "ddl-priv#5",
+    "sql-grant#6",
+    "sql-grant#4",
+    "sql-alterdefaultprivileges#1",
+    "sql-grant#0"
+   ],
+   "metrics": {
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "recall@20": 0.5,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "two_03",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "sql-dropprocedure#1",
+    "sql-dropprocedure#0",
+    "sql-droproutine#0",
+    "sql-alterprocedure#1",
+    "sql-dropfunction#1",
+    "sql-alterextension#1",
+    "sql-dropfunction#0",
+    "sql-createprocedure#1",
+    "ddl-depend#1",
+    "sql-createprocedure#3"
+   ],
+   "metrics": {
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "two_04",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "indexes-multicolumn#1",
+    "indexes-multicolumn#0",
+    "indexes-types#2",
+    "sql-createtable#16",
+    "sql-createindex#11",
+    "indexes-index-only-scans#3",
+    "sql-createindex#0",
+    "multivariate-statistics-examples#5",
+    "locking-indexes#0",
+    "sql-createindex#5"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "latency_s": 0.0468
+  },
+  {
+   "id": "two_05",
+   "type": "two_passage",
+   "split": "dev",
+   "ranked": [
+    "queries-values#0",
+    "sql-values#0",
+    "queries-order#0",
+    "queries-select-lists#1",
+    "sql-select#22",
+    "sql-createaggregate#3",
+    "sql-select#9",
+    "queries-overview#0",
+    "typeconv-select#0",
+    "queries-order#1"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "recall@20": 0.5,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.38685280723454163
+   },
+   "latency_s": 0.0465
+  },
+  {
+   "id": "two_06",
+   "type": "two_passage",
+   "split": "dev",
+   "ranked": [
+    "dml-returning#0",
+    "sql-createpolicy#5",
+    "sql-merge#6",
+    "sql-merge#1",
+    "dml-returning#1",
+    "sql-createpolicy#4",
+    "sql-merge#8",
+    "sql-merge#7",
+    "sql-merge#0",
+    "sql-merge#3"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.8503449055347546
+   },
+   "latency_s": 0.047
+  },
+  {
+   "id": "two_07",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "sql-alterdatabase#1",
+    "sql-rollback-prepared#0",
+    "transaction-iso#7",
+    "transaction-iso#1",
+    "transaction-iso#0",
+    "sql-begin#0",
+    "backup-dump#0",
+    "explicit-locking#7",
+    "sql-rollback#0",
+    "sql-lock#3"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "two_08",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "sql-createrole#4",
+    "sql-alterrole#1",
+    "sql-createrole#5",
+    "sql-set-role#1",
+    "sql-createrole#2",
+    "sql-createrole#0",
+    "sql-createrole#3",
+    "sql-createrole#1",
+    "sql-createuser#0",
+    "sql-alterrole#0"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.7481537067405115
+   },
+   "latency_s": 0.0466
+  },
+  {
+   "id": "two_09",
+   "type": "two_passage",
+   "split": "test",
+   "ranked": [
+    "sql-createdomain#2",
+    "sql-alterdomain#2",
+    "sql-createdomain#1",
+    "ddl-constraints#2",
+    "sql-alterdomain#1",
+    "ddl-constraints#3",
+    "sql-createfunction#5",
+    "sql-createfunction#9",
+    "sql-alterdomain#0",
+    "sql-createdomain#0"
+   ],
+   "metrics": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 0.6131471927654584
+   },
+   "latency_s": 0.0464
+  },
+  {
+   "id": "two_10",
+   "type": "two_passage",
+   "split": "dev",
+   "ranked": [
+    "sql-createview#6",
+    "sql-createview#5",
+    "sql-createrule#0",
+    "sql-createrule#1",
+    "sql-createview#2",
+    "sql-createview#4",
+    "sql-createtrigger#6",
+    "sql-createrule#3",
+    "sql-createview#7",
+    "sql-createrule#2"
+   ],
+   "metrics": {
+    "recall@1": 0.0,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "recall@20": 1.0,
+    "mrr@10": 0.3333333333333333,
+    "ndcg@10": 0.5
+   },
+   "latency_s": 0.0465
+  }
+ ]
+}

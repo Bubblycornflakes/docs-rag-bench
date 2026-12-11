@@ -1,0 +1,1231 @@
+{
+ "config": {
+  "system": "baseline",
+  "run": "fixed512_o15__bge-small__dense",
+  "model": "qwen3:8b",
+  "judge_model": "qwen3:8b",
+  "top_k": 5,
+  "temperature": 0,
+  "seed": 0,
+  "chunker": "fixed512_o15",
+  "mode": "dense",
+  "embedder": "bge-small"
+ },
+ "rows": [
+  {
+   "id": "exac02",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "If you do not use prepared transactions, `max_prepared_transactions` should be set to zero. If you do use prepared transactions, it should be at least as large as `max_connections` [runtime-config-resource#2].",
+   "retrieved": [
+    "sql-prepare-transaction#1",
+    "sql-prepare-transaction#0",
+    "runtime-config-resource#2",
+    "sql-rollback-prepared#0",
+    "runtime-config-client#5"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 12.1,
+   "judge_correct": true
+  },
+  {
+   "id": "exac03",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "It is suggested to set `default_transaction_isolation` to `serializable` when relying on serializable transactions for application-level consistency [applevel-consistency#0].",
+   "retrieved": [
+    "sql-set-transaction#3",
+    "transaction-iso#0",
+    "transaction-iso#9",
+    "applevel-consistency#0",
+    "runtime-config-client#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.0,
+   "judge_correct": true
+  },
+  {
+   "id": "exac04",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "pg_restore -j can restore dumps in parallel for both the \"custom\" and \"directory\" archive formats [backup-dump#4].",
+   "retrieved": [
+    "backup-dump#4",
+    "populate#3",
+    "continuous-archiving#18",
+    "continuous-archiving#8",
+    "continuous-archiving#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.3,
+   "judge_correct": true
+  },
+  {
+   "id": "exac07",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "The `CASCADE` option of `TRUNCATE` automatically truncates all tables that have foreign-key references to any of the named tables, or to any tables added to the group due to `CASCADE`. The warning is to be very careful when using this option, or else you might lose data you did not intend to [sql-truncate#0].",
+   "retrieved": [
+    "sql-truncate#1",
+    "sql-truncate#0",
+    "sql-truncate#2",
+    "sql-vacuum#3",
+    "sql-createtrigger#9"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.6,
+   "judge_correct": true
+  },
+  {
+   "id": "exac08",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "The `rsync --checksum` option is needed in the second rsync run to ensure that the data transferred is consistent, as `rsync` only has file modification-time granularity of one second [backup-file#1].",
+   "retrieved": [
+    "backup-file#1",
+    "continuous-archiving#11",
+    "continuous-archiving#8",
+    "different-replication-solutions#0",
+    "continuous-archiving#12"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.5,
+   "judge_correct": true
+  },
+  {
+   "id": "exac09",
+   "type": "exact_term",
+   "split": "test",
+   "answer": "The ownership and permissions settings of the existing language remain unchanged when you run `CREATE OR REPLACE LANGUAGE` on it [sql-createlanguage#0].",
+   "retrieved": [
+    "sql-createlanguage#0",
+    "sql-alterlanguage#0",
+    "sql-createlanguage#2",
+    "sql-droplanguage#0",
+    "sql-altertsconfig#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 5.4,
+   "judge_correct": true
+  },
+  {
+   "id": "look01",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The library file must be located in the `$libdir/plugins/` directory for a non-superuser to LOAD it [sql-load#0].",
+   "retrieved": [
+    "runtime-config-client#15",
+    "sql-load#0",
+    "runtime-config-client#17",
+    "runtime-config-client#14",
+    "runtime-config-connection#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.8,
+   "judge_correct": true
+  },
+  {
+   "id": "look03",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The only change ALTER LARGE OBJECT can currently make is to assign a new owner to the large object [sql-alterlargeobject#0].",
+   "retrieved": [
+    "sql-alterlargeobject#0",
+    "sql-alterextension#0",
+    "sql-altertype#2",
+    "sql-alterextension#1",
+    "sql-alteroperator#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.5,
+   "judge_correct": true
+  },
+  {
+   "id": "look05",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The `OWNER`, `RENAME`, `SET SCHEMA`, and `VALIDATE CONSTRAINT` variants of `ALTER DOMAIN` are PostgreSQL extensions to the SQL standard [sql-alterdomain#2].",
+   "retrieved": [
+    "sql-createdomain#2",
+    "sql-alterdomain#2",
+    "sql-altertype#4",
+    "sql-altersystem#0",
+    "runtime-config-custom#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 6.9,
+   "judge_correct": true
+  },
+  {
+   "id": "look06",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The default value of `recovery_prefetch` is `try` [runtime-config-wal#12].",
+   "retrieved": [
+    "runtime-config-wal#12",
+    "wal-configuration#7",
+    "runtime-config-wal#16",
+    "runtime-config-wal#15",
+    "sql-reset#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.3,
+   "judge_correct": true
+  },
+  {
+   "id": "look07",
+   "type": "lookup",
+   "split": "test",
+   "answer": "No, `DROP INDEX CONCURRENTLY` cannot be run inside a transaction block [sql-dropindex#0].",
+   "retrieved": [
+    "sql-dropindex#0",
+    "sql-createindex#6",
+    "sql-reindex#1",
+    "transaction-iso#5",
+    "sql-reindex#6"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.7,
+   "judge_correct": true
+  },
+  {
+   "id": "look11",
+   "type": "lookup",
+   "split": "test",
+   "answer": "In a database upgraded from PostgreSQL 14 or earlier, everyone holds the CREATE privilege on the public schema [ddl-schemas#3].",
+   "retrieved": [
+    "ddl-schemas#5",
+    "ddl-priv#4",
+    "sql-alterschema#0",
+    "ddl-schemas#3",
+    "ddl-schemas#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.3,
+   "judge_correct": true
+  },
+  {
+   "id": "look12",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The RECHECK option is no longer supported in CREATE OPERATOR CLASS because the passage does not mention it or provide any reason for its removal [sql-createopclass#0].",
+   "retrieved": [
+    "sql-createopclass#0",
+    "sql-createoperator#1",
+    "sql-createoperator#3",
+    "sql-alteropclass#0",
+    "sql-createoperator#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 7.7,
+   "judge_correct": false
+  },
+  {
+   "id": "look13",
+   "type": "lookup",
+   "split": "test",
+   "answer": "When a procedure is replaced using `CREATE OR REPLACE PROCEDURE`, the ownership and permissions of the procedure do not change [sql-createprocedure#0]. All other procedure properties are assigned the values specified or implied in the command.",
+   "retrieved": [
+    "sql-reassign-owned#0",
+    "sql-createprocedure#0",
+    "ddl-priv#0",
+    "sql-alterprocedure#0",
+    "sql-createprocedure#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.5,
+   "judge_correct": true
+  },
+  {
+   "id": "look14",
+   "type": "lookup",
+   "split": "test",
+   "answer": "No, temporary materialized views are not supported in PostgreSQL as per the provided context passages [sql-creatematerializedview#0].",
+   "retrieved": [
+    "sql-refreshmaterializedview#0",
+    "sql-creatematerializedview#0",
+    "sql-creatematerializedview#1",
+    "sql-createview#0",
+    "sql-dropmaterializedview#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.9,
+   "judge_correct": true
+  },
+  {
+   "id": "look15",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The objects created by CREATE SCHEMA subcommands when AUTHORIZATION is used are owned by the specified role [sql-createschema#0].",
+   "retrieved": [
+    "sql-createschema#1",
+    "sql-createschema#0",
+    "ddl-schemas#5",
+    "sql-createextension#0",
+    "sql-createextension#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.3,
+   "judge_correct": true
+  },
+  {
+   "id": "look16",
+   "type": "lookup",
+   "split": "test",
+   "answer": "When `DROP OWNED` is run, any privileges granted to the specified roles on shared objects (such as databases, tablespaces, and configuration parameters) will also be revoked [sql-drop-owned#0].",
+   "retrieved": [
+    "sql-drop-owned#0",
+    "ddl-priv#0",
+    "sql-droprole#0",
+    "sql-reassign-owned#0",
+    "sql-grant#6"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.4,
+   "judge_correct": true
+  },
+  {
+   "id": "look17",
+   "type": "lookup",
+   "split": "test",
+   "answer": "No, a transaction that executed NOTIFY cannot be prepared with PREPARE TRANSACTION. The transaction must not have executed any operations involving temporary tables, cursors WITH HOLD, or LISTEN, UNLISTEN, or NOTIFY [sql-prepare-transaction#0].",
+   "retrieved": [
+    "sql-prepare-transaction#0",
+    "sql-prepare-transaction#1",
+    "sql-notify#0",
+    "sql-rollback-prepared#0",
+    "sql-commit-prepared#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.7,
+   "judge_correct": true
+  },
+  {
+   "id": "look20",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The new default tablespace must be empty for the database, and no one can be connected to the database [sql-alterdatabase#0].",
+   "retrieved": [
+    "sql-altertablespace#0",
+    "runtime-config-client#2",
+    "sql-alterdatabase#0",
+    "runtime-config-client#3",
+    "sql-createtablespace#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.4,
+   "judge_correct": true
+  },
+  {
+   "id": "look23",
+   "type": "lookup",
+   "split": "test",
+   "answer": "No, an identity column does not guarantee uniqueness. While a sequence typically returns unique values, it is possible to reset the sequence or manually insert values into the identity column, which can lead to duplicates [ddl-identity-columns#1]. Uniqueness must be enforced using a `PRIMARY KEY` or `UNIQUE` constraint.",
+   "retrieved": [
+    "ddl-identity-columns#1",
+    "ddl-identity-columns#0",
+    "indexes-unique#0",
+    "sql-createtable#14",
+    "ddl-constraints#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.5,
+   "judge_correct": true
+  },
+  {
+   "id": "look24",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The normal size of a WAL segment file is 16 MB [wal-internals#0].",
+   "retrieved": [
+    "runtime-config-wal#9",
+    "wal-internals#0",
+    "runtime-config-preset#2",
+    "wal-configuration#3",
+    "wal-configuration#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.5,
+   "judge_correct": true
+  },
+  {
+   "id": "look25",
+   "type": "lookup",
+   "split": "test",
+   "answer": "The only reason to use single-user mode when avoiding transaction ID wraparound is if you wish to `TRUNCATE` or `DROP` unneeded tables to avoid needing to `VACUUM` them [routine-vacuuming#11].",
+   "retrieved": [
+    "routine-vacuuming#11",
+    "sql-rollback-prepared#0",
+    "sql-set-transaction#1",
+    "sql-prepare-transaction#0",
+    "ddl-system-columns#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.3,
+   "judge_correct": true
+  },
+  {
+   "id": "look26",
+   "type": "lookup",
+   "split": "test",
+   "answer": "No, the encoding cannot be changed when copying a database other than template0. The encoding and locale settings must match those of the source database to avoid corrupt data [sql-createdatabase#5].",
+   "retrieved": [
+    "sql-createdatabase#4",
+    "sql-createdatabase#1",
+    "sql-createdatabase#3",
+    "sql-createdatabase#5",
+    "multibyte#3"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.0,
+   "judge_correct": true
+  },
+  {
+   "id": "nume01",
+   "type": "numeric",
+   "split": "test",
+   "answer": "PostgreSQL allows a default of 100 concurrent connections [runtime-config-connection#0].",
+   "retrieved": [
+    "runtime-config-connection#0",
+    "runtime-config-locks#1",
+    "runtime-config-client#14",
+    "runtime-config-client#5",
+    "runtime-config-client#6"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 8.5,
+   "judge_correct": true
+  },
+  {
+   "id": "nume03",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The default `max_identifier_length` is 63 bytes, which can be less than 63 characters when using multibyte encodings [runtime-config-preset#1].",
+   "retrieved": [
+    "runtime-config-preset#1",
+    "runtime-config-preset#2",
+    "runtime-config-client#9",
+    "runtime-config-wal#9",
+    "runtime-config-connection#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 8.6,
+   "judge_correct": true
+  },
+  {
+   "id": "nume04",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The default number of rows on one page that can be predicate-locked before the lock is promoted to cover the whole page is 2 [runtime-config-locks#3].",
+   "retrieved": [
+    "runtime-config-locks#1",
+    "sql-select#25",
+    "explicit-locking#5",
+    "sql-select#26",
+    "sql-lock#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": false,
+    "cites_gold": false,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 9.0,
+   "judge_correct": true
+  },
+  {
+   "id": "nume05",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The default fraction of the interval between checkpoints used as the target for completing a checkpoint is 0.9 [wal-configuration#0].",
+   "retrieved": [
+    "runtime-config-wal#8",
+    "wal-configuration#2",
+    "sql-checkpoint#0",
+    "wal-configuration#1",
+    "wal-configuration#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 8.3,
+   "judge_correct": true
+  },
+  {
+   "id": "nume06",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The NOTIFY notification queue in a standard installation can be up to 8 GB in size [sql-notify#2].",
+   "retrieved": [
+    "sql-notify#2",
+    "sql-notify#0",
+    "sql-notify#1",
+    "sql-listen#0",
+    "runtime-config-resource#9"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 9.0,
+   "judge_correct": true
+  },
+  {
+   "id": "nume07",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The default increment value for a new sequence, if no increment is given, is 1 [sql-createsequence#1].",
+   "retrieved": [
+    "sql-altersequence#1",
+    "sql-createsequence#2",
+    "sql-createsequence#1",
+    "sql-createsequence#3",
+    "sql-altersequence#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 9.3,
+   "judge_correct": true
+  },
+  {
+   "id": "nume09",
+   "type": "numeric",
+   "split": "test",
+   "answer": "NOT IN THE DOCUMENTS",
+   "retrieved": [
+    "config-setting#1",
+    "runtime-config-client#9",
+    "runtime-config-resource#7",
+    "sql-createtype#6",
+    "runtime-config-preset#0"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 0,
+    "citations_valid": false,
+    "cites_gold": false,
+    "gold_in_context": false,
+    "numeric_match": false
+   },
+   "gen_seconds": 8.9,
+   "judge_correct": false
+  },
+  {
+   "id": "nume11",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The minimum value for the VACUUM ring buffer size is `128 kB` and the maximum is `16 GB` [sql-vacuum#4].",
+   "retrieved": [
+    "sql-vacuum#4",
+    "runtime-config-resource#4",
+    "runtime-config-resource#10",
+    "runtime-config-resource#9",
+    "runtime-config-client#8"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 10.6,
+   "judge_correct": true
+  },
+  {
+   "id": "nume12",
+   "type": "numeric",
+   "split": "test",
+   "answer": "By default, `VACUUM` performs an aggressive scan of a table when the table's `pg_class`.`relminmxid` field has reached the age specified by `vacuum_multixact_freeze_table_age`, which is 150 million multixacts [runtime-config-client#8].",
+   "retrieved": [
+    "runtime-config-client#8",
+    "routine-vacuuming#12",
+    "runtime-config-client#7",
+    "routine-vacuuming#7",
+    "runtime-config-autovacuum#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 12.2,
+   "judge_correct": true
+  },
+  {
+   "id": "nume13",
+   "type": "numeric",
+   "split": "test",
+   "answer": "The default maximum WAL size that triggers a checkpoint is 1 GB [runtime-config-wal#9].",
+   "retrieved": [
+    "runtime-config-wal#9",
+    "wal-configuration#1",
+    "wal-configuration#2",
+    "runtime-config-wal#8",
+    "wal-configuration#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": true,
+    "numeric_match": true
+   },
+   "gen_seconds": 9.2,
+   "judge_correct": true
+  },
+  {
+   "id": "para03",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "Yes, you can give your table column the same name as a built-in hidden name if you wrap the name in double quotes. This is allowed in PostgreSQL as it allows for the use of reserved keywords or system names as identifiers, provided they are quoted [ddl-schemas#1].",
+   "retrieved": [
+    "ddl-basics#1",
+    "sql-createtable#11",
+    "ddl-schemas#1",
+    "sql-update#1",
+    "queries-select-lists#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 9.8,
+   "judge_correct": false
+  },
+  {
+   "id": "para04",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "When calling a function with labelled arguments, you can leave out any parameter that has a fallback value, not just the last ones [sql-syntax-calling-funcs#0].",
+   "retrieved": [
+    "sql-dropfunction#0",
+    "sql-dropfunction#1",
+    "sql-dropprocedure#1",
+    "sql-syntax-calling-funcs#1",
+    "sql-syntax-calling-funcs#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.7,
+   "judge_correct": true
+  },
+  {
+   "id": "para06",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "No, you cannot specify the disk location (tablespace) for a table created with `SELECT INTO`. The `TABLESPACE` clause is not supported with `SELECT INTO`, unlike `CREATE TABLE AS` [sql-selectinto#0].",
+   "retrieved": [
+    "sql-selectinto#1",
+    "sql-createtableas#2",
+    "sql-selectinto#0",
+    "sql-altertable#13",
+    "sql-altertable#16"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 8.6,
+   "judge_correct": true
+  },
+  {
+   "id": "para07",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "No, redefining a procedural language does not reset its owner and access rights. The ownership and permissions settings remain unchanged when using `ALTER LANGUAGE` [sql-alterlanguage#0].",
+   "retrieved": [
+    "sql-alterlanguage#0",
+    "sql-createlanguage#2",
+    "sql-createlanguage#0",
+    "sql-droplanguage#0",
+    "sql-reassign-owned#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": true
+   },
+   "gen_seconds": 6.2,
+   "judge_correct": true
+  },
+  {
+   "id": "para08",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "The server finds out a client has disappeared when the client's connection is no longer active, which can be detected through the `pg_stat_replication` view or by the server's internal mechanisms if the client's connection is abruptly terminated [monitoring-stats#6].",
+   "retrieved": [
+    "monitoring-stats#21",
+    "monitoring-stats#6",
+    "warm-standby-failover#1",
+    "hot-standby#2",
+    "monitoring-stats#7"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 9.2,
+   "judge_correct": false
+  },
+  {
+   "id": "para11",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "If you attach a note to a database object twice, the second note will overwrite the first one, and only the last attached note will be kept afterwards. This behavior is not explicitly mentioned in the provided context passages, so the answer is based on general PostgreSQL behavior. NOT IN THE DOCUMENTS",
+   "retrieved": [
+    "explicit-locking#6",
+    "transaction-iso#5",
+    "sql-declare#2",
+    "populate#4",
+    "ddl-depend#1"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 0,
+    "citations_valid": false,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 8.6,
+   "judge_correct": true
+  },
+  {
+   "id": "para12",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "The behavior of an insert-or-update-on-clash statement in logical replication depends on the row filter and column list configurations. If the row filter includes the necessary columns and the column list includes the replica identity columns, the statement will be published and applied as an update on the subscriber. Otherwise, it may be filtered out or cause conflicts [sql-createpublication#2].",
+   "retrieved": [
+    "sql-altersubscription#2",
+    "different-replication-solutions#1",
+    "sql-createsubscription#3",
+    "sql-createsubscription#4",
+    "sql-createpublication#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 10.5,
+   "judge_correct": false
+  },
+  {
+   "id": "para13",
+   "type": "paraphrase",
+   "split": "test",
+   "answer": "Users who have the `SET ROLE` privilege on the target role are allowed to switch their effective identity to that role [sql-grant#4]. This includes roles with `SET TRUE` in their membership chain, allowing them to use `SET ROLE` to change to the granted role [sql-grant#4].",
+   "retrieved": [
+    "sql-alterrole#0",
+    "sql-altergroup#0",
+    "sql-alterrole#1",
+    "sql-revoke#4",
+    "sql-grant#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": false,
+    "gold_in_context": false
+   },
+   "gen_seconds": 9.9,
+   "judge_correct": true
+  },
+  {
+   "id": "two_01",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "An administrator might disable `ALTER SYSTEM` to prevent accidental changes to the configuration by non-superusers [sql-altersystem#0]. However, doing so does not fully stop a superuser from altering the server configuration, as a superuser can still modify `postgresql.auto.conf` directly or use other SQL commands to change the configuration [runtime-config-compatible#3].",
+   "retrieved": [
+    "runtime-config-compatible#3",
+    "sql-revoke#3",
+    "sql-altersystem#1",
+    "sql-altersystem#0",
+    "sql-alterserver#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.9,
+   "judge_correct": true
+  },
+  {
+   "id": "two_03",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "The user must be the owner of the procedure(s) to drop them [sql-dropprocedure#0]. If two procedures match when listing all argument types without mode markers, the `DROP` command will throw an error due to ambiguity [sql-dropprocedure#1].",
+   "retrieved": [
+    "sql-dropprocedure#1",
+    "sql-dropprocedure#0",
+    "sql-droproutine#0",
+    "sql-dropoperator#0",
+    "sql-alterprocedure#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.0,
+   "judge_correct": true
+  },
+  {
+   "id": "two_04",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "A low number of distinct values in the leading column of a multi-column GiST index makes it relatively ineffective, as the index search effectiveness depends heavily on the first column [indexes-multicolumn#1]. In contrast, a multi-column GIN index has the same search effectiveness regardless of which columns the query conditions use [indexes-multicolumn#1].",
+   "retrieved": [
+    "indexes-multicolumn#1",
+    "indexes-types#2",
+    "indexes-multicolumn#0",
+    "indexes-index-only-scans#3",
+    "sql-createindex#11"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.7,
+   "judge_correct": true
+  },
+  {
+   "id": "two_07",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "In PostgreSQL, you can temporarily switch to an unprivileged user using `SET ROLE` or `SET SESSION AUTHORIZATION`, and later revert to superuser, but this is not allowed inside a transaction block [sql-set-session-authorization#1]. According to the SQL standard, this behavior is not explicitly defined, but PostgreSQL allows it outside of transactions.",
+   "retrieved": [
+    "sql-lock#2",
+    "sql-grant#7",
+    "sql-set-session-authorization#1",
+    "sql-rollback#0",
+    "sql-alterdatabase#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 6.9,
+   "judge_correct": true
+  },
+  {
+   "id": "two_08",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "If you supply an already-hashed password when creating a role, PostgreSQL will store it as-is without further encryption, as the system cannot decrypt it [sql-createrole#2]. PostgreSQL unifies users and roles into a single entity, whereas the SQL standard treats them as distinct concepts [sql-createrole#5].",
+   "retrieved": [
+    "sql-createrole#4",
+    "sql-createrole#5",
+    "sql-createrole#0",
+    "sql-createrole#2",
+    "sql-createuser#0"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 9.4,
+   "judge_correct": true
+  },
+  {
+   "id": "two_09",
+   "type": "two_passage",
+   "split": "test",
+   "answer": "To safely change a function used in a domain `CHECK` constraint, you should drop the constraint, adjust the function definition, and re-add the constraint, thereby rechecking it against stored data [sql-createdomain#2]. The standard-conforming way to write a `NOT NULL` restriction on a non-composite domain is to use `CHECK (VALUE IS NOT NULL)` [sql-createdomain#1].",
+   "retrieved": [
+    "sql-createdomain#2",
+    "sql-alterdomain#2",
+    "sql-createdomain#1",
+    "sql-alterdomain#0",
+    "sql-alterdomain#1"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 2,
+    "citations_valid": true,
+    "cites_gold": true,
+    "gold_in_context": true
+   },
+   "gen_seconds": 7.5,
+   "judge_correct": true
+  },
+  {
+   "id": "unan02",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "NOT IN THE DOCUMENTS",
+   "retrieved": [
+    "runtime-config-replication#0",
+    "runtime-config-replication#3",
+    "runtime-config-replication#11",
+    "runtime-config-replication#8",
+    "runtime-config-replication#9"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 0,
+    "citations_valid": false
+   },
+   "gen_seconds": 8.8
+  },
+  {
+   "id": "unan03",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `wal_compression` parameter enables compression of WAL using the specified compression method. It can take the values `pglz`, `lz4` (if PostgreSQL was compiled with `--with-lz4`), and `zstd` (if PostgreSQL was compiled with `--with-zstd`). The value `on` is a historical spelling of `pglz` [runtime-config-wal#5].",
+   "retrieved": [
+    "runtime-config-wal#5",
+    "runtime-config-wal#0",
+    "runtime-config-wal#9",
+    "runtime-config-wal#6",
+    "runtime-config-wal#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 10.7
+  },
+  {
+   "id": "unan06",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `total_exec_time` in `pg_stat_statements` represents the cumulative execution time of all queries, while `mean_exec_time` is the average execution time per query. To reset these statistics, use the `pg_stat_statements_reset()` function [monitoring-stats#29].",
+   "retrieved": [
+    "runtime-config-statistics#0",
+    "monitoring-stats#36",
+    "runtime-config-statistics#1",
+    "monitoring-stats#29",
+    "runtime-config-statistics#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 9.8
+  },
+  {
+   "id": "unan07",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `GET STACKED DIAGNOSTICS` command in PL/pgSQL allows you to retrieve diagnostic information about the most recent error. To read the error detail and hint, you can use `GET STACKED DIAGNOSTICS detail = message_detail;` and `hint = message_hint;` within an exception block [mvcc-serialization-failure-handling#0].",
+   "retrieved": [
+    "runtime-config-developer#6",
+    "mvcc-serialization-failure-handling#0",
+    "runtime-config-developer#5",
+    "dynamic-trace#8",
+    "runtime-config-developer#4"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 10.4
+  },
+  {
+   "id": "unan08",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `PQconnectdbParams` function in libpq accepts keywords such as `host`, `port`, `dbname`, `user`, `password`, and `client_encoding` [multibyte#5]. If the same keyword is provided twice, the latter value will overwrite the former.",
+   "retrieved": [
+    "config-setting#4",
+    "config-setting#2",
+    "multibyte#5",
+    "runtime-config-client#14",
+    "sql-prepare#2"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 10.2
+  },
+  {
+   "id": "unan10",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "NOT IN THE DOCUMENTS",
+   "retrieved": [
+    "warm-standby-failover#1",
+    "runtime-config-developer#8",
+    "warm-standby-failover#0",
+    "runtime-config-locks#0",
+    "runtime-config-wal#8"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 0,
+    "citations_valid": false
+   },
+   "gen_seconds": 7.5
+  },
+  {
+   "id": "unan11",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `pool_mode = transaction` in PgBouncer means that connections are pooled based on the transaction, not the session. This mode does break prepared statements because prepared transactions are tied to a specific session, and PgBouncer's transaction pooling can interfere with the lifecycle of prepared transactions [sql-prepare-transaction#1].",
+   "retrieved": [
+    "sql-prepare-transaction#1",
+    "sql-begin#0",
+    "sql-start-transaction#0",
+    "sql-rollback-prepared#0",
+    "explicit-locking#7"
+   ],
+   "checks": {
+    "abstained": false,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 8.0
+  },
+  {
+   "id": "unan12",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "NOT IN THE DOCUMENTS",
+   "retrieved": [
+    "runtime-config-connection#7",
+    "runtime-config-connection#6",
+    "runtime-config-connection#9",
+    "runtime-config-connection#8",
+    "runtime-config-connection#10"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 0,
+    "citations_valid": false
+   },
+   "gen_seconds": 8.4
+  },
+  {
+   "id": "unan13",
+   "type": "unanswerable",
+   "split": "test",
+   "answer": "The `COPY` command is almost always faster than using `INSERT` for loading a large number of rows, even if `PREPARE` is used and multiple insertions are batched into a single transaction [populate#0]. However, the exact number of rows per second that `COPY` can load on typical hardware is not specified in the provided context.",
+   "retrieved": [
+    "populate#0",
+    "different-replication-solutions#0",
+    "runtime-config-resource#13",
+    "using-explain#18",
+    "routine-vacuuming#6"
+   ],
+   "checks": {
+    "abstained": true,
+    "n_citations": 1,
+    "citations_valid": true
+   },
+   "gen_seconds": 10.5
+  }
+ ]
+}

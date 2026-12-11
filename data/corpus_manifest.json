@@ -1,0 +1,1489 @@
+{
+ "source": "https://www.postgresql.org/docs/17/",
+ "licence": "PostgreSQL Licence",
+ "licence_url": "https://www.postgresql.org/docs/17/legalnotice.html",
+ "fetched": "2026-12-11",
+ "pages": {
+  "admin.html": {
+   "sha256": "1f88c1fd425788179bdff7b59cdea2e2f5ac8195aef4c2b3a20c3518860d803b",
+   "title": "Part\u00a0III.\u00a0Server Administration",
+   "words": 174
+  },
+  "applevel-consistency.html": {
+   "sha256": "281e3a9205e99e8dcc7608b332ca6fa4e3f7a6f2553e42a03516a24ea5ac82d6",
+   "title": "Data Consistency Checks at the Application Level #",
+   "words": 973
+  },
+  "backup-dump.html": {
+   "sha256": "7ebd99bb9a0d562aacfc42d67701ffe39c1fd379272aab9a2f77b3d1594167fc",
+   "title": "SQL Dump #",
+   "words": 1539
+  },
+  "backup-file.html": {
+   "sha256": "e1afb04803051c40d82fe4ed54dc32518baa0fff7e04aa4832021c2a6d6f5160",
+   "title": "File System Level Backup #",
+   "words": 711
+  },
+  "backup.html": {
+   "sha256": "ace37bee1d9b0fa0fdca6db94574588cf8c82c2f32a6ba7d95abcf9d2e04f6a0",
+   "title": "Chapter\u00a025.\u00a0Backup and Restore",
+   "words": 78
+  },
+  "bki-example.html": {
+   "sha256": "12bf4da0f2a2ad05081cb4ffeca1f75588162652f37da4e3806898cbac044b30",
+   "title": "BKI Example #",
+   "words": 69
+  },
+  "checksums.html": {
+   "sha256": "03522fcf1c8742e04233e5a011882e407d026ed301513398722f339025b1f9eb",
+   "title": "Data Checksums #",
+   "words": 186
+  },
+  "config-setting.html": {
+   "sha256": "145539faa940211f40fef35a6e532d0d48767d1f431bc0d6389b4e94aeb78800",
+   "title": "Setting Parameters #",
+   "words": 2045
+  },
+  "continuous-archiving.html": {
+   "sha256": "30e00c9a2bef3a08838c696a6766ce2c8fe0ac101a304ba3faa41346642f69ff",
+   "title": "Continuous Archiving and Point-in-Time Recovery (PITR) #",
+   "words": 7112
+  },
+  "ddl-alter.html": {
+   "sha256": "1e6145ba9344168e124776a79c24b87e6f398960058d472ca78c3414d5ee90c6",
+   "title": "Modifying Tables #",
+   "words": 1012
+  },
+  "ddl-basics.html": {
+   "sha256": "5e716a059a2f02b985dd4811a016d49b592a6cd55514df76173ba724285bbfe8",
+   "title": "Table Basics #",
+   "words": 768
+  },
+  "ddl-constraints.html": {
+   "sha256": "e833430d89ee06d6fb1b421060bb3261ff9589c6ed149d0224fb6cb8b91323f3",
+   "title": "Constraints #",
+   "words": 3520
+  },
+  "ddl-default.html": {
+   "sha256": "0596725976545d575c3211680831454a3f452b109a5d05d54d0f05abd2f13a14",
+   "title": "Default Values #",
+   "words": 256
+  },
+  "ddl-depend.html": {
+   "sha256": "57cd251effdec3d2c137098212f860553faf7fc805e6925fd634b968b7eab1ea",
+   "title": "Dependency Tracking #",
+   "words": 630
+  },
+  "ddl-foreign-data.html": {
+   "sha256": "0e2da2b13c9130cd9fb1f0a1e655f5508ae93bb50ad0927eabebe0214a9f8c4b",
+   "title": "Foreign Data #",
+   "words": 303
+  },
+  "ddl-generated-columns.html": {
+   "sha256": "955fbfdc47015439cd7e6d356f2609b46a315d4b9b7bf7f5b5d50dd2e9d76042",
+   "title": "Generated Columns #",
+   "words": 743
+  },
+  "ddl-identity-columns.html": {
+   "sha256": "c39979535ef5c921fd21fd83dca399e183d2d5b3c0a07a5772edaecad3a47c96",
+   "title": "Identity Columns #",
+   "words": 525
+  },
+  "ddl-inherit.html": {
+   "sha256": "e46f5f70289efd33b32b673dc2a2cf2e199855efe47228966ea73835b0b24989",
+   "title": "Inheritance #",
+   "words": 1724
+  },
+  "ddl-others.html": {
+   "sha256": "3899c73a8011c4059a127386b143d245cfa77ca3f105072e10795e14b97b13e8",
+   "title": "Other Database Objects #",
+   "words": 102
+  },
+  "ddl-partitioning.html": {
+   "sha256": "4dd8b07515b69a202a7e3049a9c0573ccb6667634ac43381e1b385c3cd04718b",
+   "title": "Table Partitioning #",
+   "words": 6385
+  },
+  "ddl-priv.html": {
+   "sha256": "ceebccb1c09dbb262c012da99862e47de2e6e2a83f97166c20e4200543f986e5",
+   "title": "Privileges #",
+   "words": 2314
+  },
+  "ddl-rowsecurity.html": {
+   "sha256": "09523f570d5444a7cd242615c13bcb79ad3760a18221e9e65b90845c820f0045",
+   "title": "Row Security Policies #",
+   "words": 2449
+  },
+  "ddl-schemas.html": {
+   "sha256": "b508f09380e5761d4f46181ff6062eaf4975eb1a01a8ba035b56be508bf5e95e",
+   "title": "Schemas #",
+   "words": 2301
+  },
+  "ddl-system-columns.html": {
+   "sha256": "8752c185dff57e5b99d145bc035adc6d69b40561f03ea9f43e90a863c4d74ba2",
+   "title": "System Columns #",
+   "words": 419
+  },
+  "ddl.html": {
+   "sha256": "52382ee716f80f20c86fa5d1465f833e2cbe3a047bda0448613bfc8048167f50",
+   "title": "Chapter\u00a05.\u00a0Data Definition",
+   "words": 100
+  },
+  "different-replication-solutions.html": {
+   "sha256": "9ef068efca7b22c5e54989e309070fe0f589add998c0d2c11c62bce4285dcacb",
+   "title": "Comparison of Different Solutions #",
+   "words": 1390
+  },
+  "diskusage.html": {
+   "sha256": "3e4c1fb1cba3b670546e818863c672d6f26bde57a2ef0d412baf694586371cc0",
+   "title": "Monitoring Disk Usage #",
+   "words": 569
+  },
+  "dml-returning.html": {
+   "sha256": "800e9e3adff0fa1e4f5a27c7a5125413a183c499c3a547fec93ad9c04f795758",
+   "title": "Returning Data from Modified Rows #",
+   "words": 429
+  },
+  "dynamic-trace.html": {
+   "sha256": "1ebc14cbc13c979ed2cf5b6bcd800bf005b71cd8ad0dab70beae619d0f631701",
+   "title": "Dynamic Tracing #",
+   "words": 3069
+  },
+  "event-log-registration.html": {
+   "sha256": "a1fde6a13a18a5c0665dbbe2312a6c3bf742ae4216181260d68c97d8e3faf671",
+   "title": "Registering Event Log on Windows #",
+   "words": 98
+  },
+  "explicit-joins.html": {
+   "sha256": "c01b07ed55daa898da7cd8caa51eaddfff34ddbeef5c25d802a7e90b38e2736a",
+   "title": "Controlling the Planner with Explicit `JOIN` Clauses #",
+   "words": 1189
+  },
+  "explicit-locking.html": {
+   "sha256": "0bfaeddeb016fdb7a7e1f584d006b8572220bde19397caa521c732589e4b3c66",
+   "title": "Explicit Locking #",
+   "words": 2823
+  },
+  "high-availability.html": {
+   "sha256": "f182fe1f11a0172fb30efc6353798761ef73d9347e30f3323a5add6e70060fc6",
+   "title": "Chapter\u00a026.\u00a0High Availability, Load Balancing, and Replication",
+   "words": 447
+  },
+  "hot-standby.html": {
+   "sha256": "d93bb963e331a62830e40267ed35a065a16fef00640fbd283b33b2b0363f720c",
+   "title": "Hot Standby #",
+   "words": 4102
+  },
+  "indexes-bitmap-scans.html": {
+   "sha256": "73c05015b150d304f7e243a135cd5995165dd507f03de5998ef584ba0289f21d",
+   "title": "Combining Multiple Indexes #",
+   "words": 599
+  },
+  "indexes-collations.html": {
+   "sha256": "f69ee2ef79f30952e1dc0c28b505f892ea344d385a1505c0409ce7096abb81a8",
+   "title": "Indexes and Collations #",
+   "words": 147
+  },
+  "indexes-examine.html": {
+   "sha256": "2c881552471d12e9c4d5cb6af3dd1876632593dd6da9cf9f8a10c7bfa399c1e6",
+   "title": "Examining Index Usage #",
+   "words": 623
+  },
+  "indexes-expressional.html": {
+   "sha256": "184b9c57934dbb7a779e3536828f6b458fbea989f520b35724dad1cf38bb1bca",
+   "title": "Indexes on Expressions #",
+   "words": 324
+  },
+  "indexes-index-only-scans.html": {
+   "sha256": "d663846e51010bf35134a3254c355c65b36656e902678a86bdff74b6f5ed6684",
+   "title": "Index-Only Scans and Covering Indexes #",
+   "words": 1613
+  },
+  "indexes-intro.html": {
+   "sha256": "613600d1eded7b268676d08ffd3a10f51d1ec40be9bf74e662896859ec5f9230",
+   "title": "Introduction #",
+   "words": 697
+  },
+  "indexes-multicolumn.html": {
+   "sha256": "1a32d911103f0f0f3ce582fdf1c1c7795b6abb2fd0ece6c86c03f51efdae4048",
+   "title": "Multicolumn Indexes #",
+   "words": 638
+  },
+  "indexes-opclass.html": {
+   "sha256": "4190be80f3ceb2caf1ff8270ca47cdc23aa770c88246690772df5c6ae8a6f8a8",
+   "title": "Operator Classes and Operator Families #",
+   "words": 609
+  },
+  "indexes-ordering.html": {
+   "sha256": "efaaefdebe3ca56c1a5b50b9808816a3d83a5e481cdc8b845a1446c79970adb9",
+   "title": "Indexes and `ORDER BY` #",
+   "words": 531
+  },
+  "indexes-partial.html": {
+   "sha256": "7036aa29e379b344f102334862f3cb13faee348f8f5aebc3c23d5ee23b5f344f",
+   "title": "Partial Indexes #",
+   "words": 1500
+  },
+  "indexes-types.html": {
+   "sha256": "d4905400c49fce0b06fde9ac72444c8179a643c3d11cfd98d99072136a31b139",
+   "title": "Index Types #",
+   "words": 978
+  },
+  "indexes-unique.html": {
+   "sha256": "cb97beedfb8003595533d719f533189fec17ec746134fc90320dcd002c09a0d7",
+   "title": "Unique Indexes #",
+   "words": 186
+  },
+  "indexes.html": {
+   "sha256": "c27b1ff4b4c65af7d294e0255a2fe8a627f17e2e140b82242ad2713bf73cb996",
+   "title": "Chapter\u00a011.\u00a0Indexes",
+   "words": 52
+  },
+  "internals.html": {
+   "sha256": "443fbf04b23b05df6e2b22fe02d61f636a30079e821aa3ae5b326fe959297999",
+   "title": "Part\u00a0VII.\u00a0Internals",
+   "words": 17
+  },
+  "locking-indexes.html": {
+   "sha256": "941498cbe3b8bd99e2e5d57023e325ce989bbd1d9f03869ad84cd624c5398497",
+   "title": "Locking and Indexes #",
+   "words": 217
+  },
+  "logfile-maintenance.html": {
+   "sha256": "3249765013a9b8446367addebe7fce5e6a82a4836e7aaf1c2af538ca55898ae0",
+   "title": "Log File Maintenance #",
+   "words": 831
+  },
+  "maintenance.html": {
+   "sha256": "9b99820d1b6546191ec64fdc2051f6b0ac474c692446d73be1d8976a683eb83a",
+   "title": "Chapter\u00a024.\u00a0Routine Database Maintenance Tasks",
+   "words": 233
+  },
+  "monitoring-locks.html": {
+   "sha256": "4c85da0afc62a36fe2150b8c66de4017bb22e0da2902cb30d5e4d6acf913f479",
+   "title": "Viewing Locks #",
+   "words": 143
+  },
+  "monitoring-ps.html": {
+   "sha256": "cfa86a9df10ab898cab7e0e6a809be307682abad1da21877e0e3fc60c3aec6ac",
+   "title": "Standard Unix Tools #",
+   "words": 544
+  },
+  "monitoring-stats.html": {
+   "sha256": "c18d320e92811d6fecbe286314327286189db2eb9cb9dc55c8c9d3894da4f02c",
+   "title": "The Cumulative Statistics System #",
+   "words": 15016
+  },
+  "monitoring.html": {
+   "sha256": "0e252afbc21d4230b9c64805d0120dac6a23b4728296918b95e2562eae469440",
+   "title": "Chapter\u00a027.\u00a0Monitoring Database Activity",
+   "words": 97
+  },
+  "multibyte.html": {
+   "sha256": "db86eb18beac9a897f8d35474e67173e9e5473a3e496dfe3f11f8b49b1f1d63b",
+   "title": "Character Set Support #",
+   "words": 3296
+  },
+  "multivariate-statistics-examples.html": {
+   "sha256": "125187e25941170727e38b3f36b165002b9f1547c0a40d4d83eebd497b4ddf50",
+   "title": "Multivariate Statistics Examples #",
+   "words": 1241
+  },
+  "mvcc-caveats.html": {
+   "sha256": "8f4643c4db1c22c8ba162f54033d327e7e1b640836c1b9c142afd19a8a496dff",
+   "title": "Caveats #",
+   "words": 285
+  },
+  "mvcc-intro.html": {
+   "sha256": "b05eb729ead87297d809cacdacf17c5391a063741f878651dc84540f9030711a",
+   "title": "Introduction #",
+   "words": 236
+  },
+  "mvcc-serialization-failure-handling.html": {
+   "sha256": "d12d515395d51fb45686089a37dcc2e215c7875adfe6ff5af5f98dd217fced74",
+   "title": "Serialization Failure Handling #",
+   "words": 335
+  },
+  "mvcc.html": {
+   "sha256": "4bc7c88a783066d30b81e368216870c352862550edd7d1ecf0ed6677c59de186",
+   "title": "Chapter\u00a013.\u00a0Concurrency Control",
+   "words": 63
+  },
+  "non-durability.html": {
+   "sha256": "d8bc020face2a8c9c0744bf646a146d9136fb091394d689af315a8037d1cf68b",
+   "title": "Non-Durable Settings #",
+   "words": 227
+  },
+  "performance-tips.html": {
+   "sha256": "e784c05c5d0318f745cbc77c603740f37646d4eaa08e95f92f2256604f892a4d",
+   "title": "Chapter\u00a014.\u00a0Performance Tips",
+   "words": 44
+  },
+  "planner-stats-details.html": {
+   "sha256": "8c56ab4aab2b4dc9c66d33e7bfbb18b6d72044e18551553dbf372f3330c70e0f",
+   "title": "Chapter\u00a068.\u00a0How the Planner Uses Statistics",
+   "words": 103
+  },
+  "planner-stats-security.html": {
+   "sha256": "282ce6467fc8807be5294c6bd708f989d2a374250d5828c57d492654ebe14598",
+   "title": "Planner Statistics and Security #",
+   "words": 440
+  },
+  "planner-stats.html": {
+   "sha256": "152c13ed372d87b9070f74fad5a62b19fb91a1b0486f0c87ae496e612371281a",
+   "title": "Statistics Used by the Planner #",
+   "words": 2327
+  },
+  "populate.html": {
+   "sha256": "dfbea7f6c41d89704764665bf535303cc1ccfa6eaa3107b67c12d931ff21a5b4",
+   "title": "Populating a Database #",
+   "words": 1541
+  },
+  "progress-reporting.html": {
+   "sha256": "fedc46d731a98063599e69005510e1a4ab7dc6dfecc661103f57b21f7b22c24c",
+   "title": "Progress Reporting #",
+   "words": 3081
+  },
+  "queries-limit.html": {
+   "sha256": "75435432396ecdeedbb2244dba7477288fd4f934c9ace06b9cb3227639014178",
+   "title": "`LIMIT` and `OFFSET` #",
+   "words": 320
+  },
+  "queries-order.html": {
+   "sha256": "afbd9ac5e8b2211dd4069a490fbfcef0326600f119c709d789319ec3210e8956",
+   "title": "Sorting Rows (`ORDER BY`) #",
+   "words": 561
+  },
+  "queries-overview.html": {
+   "sha256": "72546183088c5449094ea11f1b7b160895010d21fccc03bf019ebb7a65486588",
+   "title": "Overview #",
+   "words": 302
+  },
+  "queries-select-lists.html": {
+   "sha256": "e739fa6de1bb34cd462ea3bac7e60c154d8e6f387173abeee3b10d22bb231ffb",
+   "title": "Select Lists #",
+   "words": 815
+  },
+  "queries-table-expressions.html": {
+   "sha256": "498cb0fbcc91a9944c2134cc4e71f0a363c31be17fecb7a346c9c03ff31516a6",
+   "title": "Table Expressions #",
+   "words": 5922
+  },
+  "queries-union.html": {
+   "sha256": "39950ffc00668f93ffc257f5ea67cfe51ee0ab9525f44445b118d6f9a4ed1eea",
+   "title": "Combining Queries (`UNION`, `INTERSECT`, `EXCEPT`) #",
+   "words": 386
+  },
+  "queries-values.html": {
+   "sha256": "ae3bf6a5f9c0a4bf12fa0affc9e77819c53b519a208c3b4a5fbcbc463e90d811",
+   "title": "`VALUES` Lists #",
+   "words": 302
+  },
+  "queries-with.html": {
+   "sha256": "3a2d720975fb9a64012bf4c1033d6d7089d7a5f40d1794b900ea1f66db579584",
+   "title": "`WITH` Queries (Common Table Expressions) #",
+   "words": 3300
+  },
+  "queries.html": {
+   "sha256": "0d9bfc391db1cb12bdc6db2fbda670a072920e2e383b71d3c104d532b87dc70b",
+   "title": "Chapter\u00a07.\u00a0Queries",
+   "words": 36
+  },
+  "routine-reindex.html": {
+   "sha256": "44ac7f3e6c53ba3593358e20a5925a0f903aea8d298fa3f31fa01038dbfb4b4e",
+   "title": "Routine Reindexing #",
+   "words": 219
+  },
+  "routine-vacuuming.html": {
+   "sha256": "0bb7fa17f8bb74da747a32f14db64a604e7bf315e2ac8af545d4aa800ac30649",
+   "title": "Routine Vacuuming #",
+   "words": 5550
+  },
+  "row-estimation-examples.html": {
+   "sha256": "5613785fcf48c0168171e51631be9746a2a268fa8e8e54eecf2abeaf2e666362",
+   "title": "Row Estimation Examples #",
+   "words": 2077
+  },
+  "runtime-config-autovacuum.html": {
+   "sha256": "89c637437222440057aaedc391710dc7e7dff2f9814b083e759337149be8df83",
+   "title": "Automatic Vacuuming #",
+   "words": 965
+  },
+  "runtime-config-client.html": {
+   "sha256": "51d97b17a5cf8c98e5de4575c1451ac3c83dc6e011b9f37b4ac7f987b7e9492b",
+   "title": "Client Connection Defaults #",
+   "words": 5607
+  },
+  "runtime-config-compatible.html": {
+   "sha256": "b62d161af443a4c315d6e47234a54e313ab6eb6edb5b522e0aca1408fad71988",
+   "title": "Version and Platform Compatibility #",
+   "words": 1087
+  },
+  "runtime-config-connection.html": {
+   "sha256": "442439b4a7e6ddd89129793c5ddbb560d3c5e5946bcdadb8c8c8693485a7295b",
+   "title": "Connections and Authentication #",
+   "words": 3527
+  },
+  "runtime-config-custom.html": {
+   "sha256": "f6f0b1df1a1b99299f3d14a41adcd0a09d9a2c1eedf7dfcb874f163401e993de",
+   "title": "Customized Options #",
+   "words": 150
+  },
+  "runtime-config-developer.html": {
+   "sha256": "35a71eeb3dcd4478b5775a62949648154e8f6a42deebe8e049903ea0126d0cfc",
+   "title": "Developer Options #",
+   "words": 2799
+  },
+  "runtime-config-error-handling.html": {
+   "sha256": "f95f6a2896bb7bb92a7c8e4496fea04e40e1eec34a4ec3ed614429ecbd08cbff",
+   "title": "Error Handling #",
+   "words": 522
+  },
+  "runtime-config-file-locations.html": {
+   "sha256": "96379ad84a68ba228070a0c027c2a268fded4cef2f67ec9804cd8aa8d91f62ef",
+   "title": "File Locations #",
+   "words": 405
+  },
+  "runtime-config-locks.html": {
+   "sha256": "354fa1fd02c6eb75ae33ec59762a6d4f8c0058d5ae124cbcffdf13d260684a97",
+   "title": "Lock Management #",
+   "words": 625
+  },
+  "runtime-config-logging.html": {
+   "sha256": "6083003646462670b108ff0be98ff4b7553d8ad91d58c5ede4dba63c1c292df8",
+   "title": "Error Reporting and Logging #",
+   "words": 6199
+  },
+  "runtime-config-preset.html": {
+   "sha256": "9da3d8e5f3a1816c16579721730354d4ea9180994f4bb1911bc5a4a89d3b15a8",
+   "title": "Preset Options #",
+   "words": 701
+  },
+  "runtime-config-query.html": {
+   "sha256": "c956291837adffd00b64503d907fcf5e3b7f15a7ea2e10c9354d0be4a241c5ce",
+   "title": "Query Planning #",
+   "words": 3571
+  },
+  "runtime-config-replication.html": {
+   "sha256": "808781e0ad7023a456593bd7e3302fb29c8498c2b0aa63149710e0b74e3661ce",
+   "title": "Replication #",
+   "words": 4276
+  },
+  "runtime-config-resource.html": {
+   "sha256": "41a6c595b834bb3ba0b7cd9fe448b4973ff88e46ae1f5d0e25740823bd213cf4",
+   "title": "Resource Consumption #",
+   "words": 5371
+  },
+  "runtime-config-short.html": {
+   "sha256": "8b4cb34e01c7654bc15f68a6c993ec7875c7f206f8bfa5901640c941f2c8014f",
+   "title": "Short Options #",
+   "words": 229
+  },
+  "runtime-config-statistics.html": {
+   "sha256": "4f43ea802157390f3faa3996057021fcde95de99ed6d06ea2bba3fc61ab16f2c",
+   "title": "Run-time Statistics #",
+   "words": 860
+  },
+  "runtime-config-wal.html": {
+   "sha256": "56ffa82acf4814c1eede80abd37287b114a7e17d69e67f81a7c5b6e7bba4a105",
+   "title": "Write Ahead Log #",
+   "words": 6079
+  },
+  "runtime-config.html": {
+   "sha256": "d3309b72d6e41fc96fd1217001c0b0c163262f540c091e6021ea4cc547134857",
+   "title": "Chapter\u00a019.\u00a0Server Configuration",
+   "words": 41
+  },
+  "sql-abort.html": {
+   "sha256": "99aac423bffeb6b74938687d6abe72cd51a45d2bb74ba1cd62cd32cb0364e64f",
+   "title": "ABORT",
+   "words": 167
+  },
+  "sql-alteraggregate.html": {
+   "sha256": "af31147af255ecc687ebdb714b65ffc3cc58529c3fbfa134def00de261538afb",
+   "title": "ALTER AGGREGATE",
+   "words": 502
+  },
+  "sql-altercollation.html": {
+   "sha256": "450dbe0c24b9dc6ac97d137cc518282c9f8d389e722656ebc49688815980e6e2",
+   "title": "ALTER COLLATION",
+   "words": 643
+  },
+  "sql-alterconversion.html": {
+   "sha256": "e6e23860d9014add2862e9c19363b0ded38013a6bafe16c85484fddb283eddb6",
+   "title": "ALTER CONVERSION",
+   "words": 204
+  },
+  "sql-alterdatabase.html": {
+   "sha256": "483ad80da26918330347064f8a6002ae2100071f2b99595599b27d2f7aef14b5",
+   "title": "ALTER DATABASE",
+   "words": 645
+  },
+  "sql-alterdefaultprivileges.html": {
+   "sha256": "f3146f59a61460578b45560423c0742128847fd63cda287c3da046eb9fc71f3a",
+   "title": "ALTER DEFAULT PRIVILEGES",
+   "words": 1091
+  },
+  "sql-alterdomain.html": {
+   "sha256": "834d298f60996f803841da1ba76ba7657a4739dd8878c708aecfb775222b5ddf",
+   "title": "ALTER DOMAIN",
+   "words": 938
+  },
+  "sql-altereventtrigger.html": {
+   "sha256": "a508d694c017580e5395f05f5654a9a1f46760210b241790047d077b13e9c090",
+   "title": "ALTER EVENT TRIGGER",
+   "words": 166
+  },
+  "sql-alterextension.html": {
+   "sha256": "5c6e663ef7b3632cecd2075711db51e22fd770897212871c95c3f3c08a68ac0d",
+   "title": "ALTER EXTENSION",
+   "words": 761
+  },
+  "sql-alterforeigndatawrapper.html": {
+   "sha256": "a4f8288979960c41c4e0b40dfc28dc4b26c2f2dcdeafe32a909640992a09c194",
+   "title": "ALTER FOREIGN DATA WRAPPER",
+   "words": 452
+  },
+  "sql-alterforeigntable.html": {
+   "sha256": "06b7c772661f953132d166c2adc34c1e47b3ed734fc279b7c17e137ae542afe5",
+   "title": "ALTER FOREIGN TABLE",
+   "words": 1689
+  },
+  "sql-alterfunction.html": {
+   "sha256": "361e0c97f5c60ce0adfc7d368a15788eeffc7dc1b21d482a23b9760a3daacb51",
+   "title": "ALTER FUNCTION",
+   "words": 1108
+  },
+  "sql-altergroup.html": {
+   "sha256": "5f3e4ef31c86e7f64d4883c00f6f0607488241eaf72ce66b79c07bd4af6c5f8d",
+   "title": "ALTER GROUP",
+   "words": 296
+  },
+  "sql-alterindex.html": {
+   "sha256": "959247f291563cbe5afd5fd92f094bb8cd637636502f74dfead6250c20e958ac",
+   "title": "ALTER INDEX",
+   "words": 959
+  },
+  "sql-alterlanguage.html": {
+   "sha256": "d7077ad6938bf135dbe091c2efee2655e2b0ae8c6fdc63f38e10eb3498c96ea8",
+   "title": "ALTER LANGUAGE",
+   "words": 121
+  },
+  "sql-alterlargeobject.html": {
+   "sha256": "81cffc76d8938558cbc8bd7419926f758ee09281a5cd7aee337d453aa0eb5d63",
+   "title": "ALTER LARGE OBJECT",
+   "words": 135
+  },
+  "sql-altermaterializedview.html": {
+   "sha256": "41712aa1395606023ba58b9ece602ba5e33a8d9e39105b123ffd7e85f321817e",
+   "title": "ALTER MATERIALIZED VIEW",
+   "words": 477
+  },
+  "sql-alteropclass.html": {
+   "sha256": "297ae7a54b1a24b41120e58a7852dea4520a39c09d7e9166ca03053b0d937d4a",
+   "title": "ALTER OPERATOR CLASS",
+   "words": 211
+  },
+  "sql-alteroperator.html": {
+   "sha256": "4be5865280d2683160eeb607fd79ac022bf1ddfae83c9214b050b9b244c6b8e3",
+   "title": "ALTER OPERATOR",
+   "words": 500
+  },
+  "sql-alteropfamily.html": {
+   "sha256": "75e3e594ba29f895910be2a34effea3697b148a34831c76eb7a9fb9383af3e6c",
+   "title": "ALTER OPERATOR FAMILY",
+   "words": 1151
+  },
+  "sql-alterpolicy.html": {
+   "sha256": "a2ec45f0ba984172a7c39cb247e967210b8ee8bf5723f9f95f77a1daa4ceb23c",
+   "title": "ALTER POLICY",
+   "words": 271
+  },
+  "sql-alterprocedure.html": {
+   "sha256": "0ff566df78fa054ccfe180883fa061c4cefea5fa19488ac3538a98b30c58301a",
+   "title": "ALTER PROCEDURE",
+   "words": 845
+  },
+  "sql-alterpublication.html": {
+   "sha256": "0b70df451736188c77d4056e79f2aa3b914cf818640f72930b3223a3c29e86cf",
+   "title": "ALTER PUBLICATION",
+   "words": 757
+  },
+  "sql-alterrole.html": {
+   "sha256": "cec332af9cea5c7bf7f2aa21bfe450c5efc99e1e78ad4c0ab03e6705afc5c1bc",
+   "title": "ALTER ROLE",
+   "words": 1096
+  },
+  "sql-alterroutine.html": {
+   "sha256": "e22149d8447fe4070d9ac36d71542f5e855a9016645d3181585eca616c69dd23",
+   "title": "ALTER ROUTINE",
+   "words": 330
+  },
+  "sql-alterrule.html": {
+   "sha256": "6dde7de50c2390401c69aa622820970cb9dd2be94aba4d29ad4d8d0558c6f0af",
+   "title": "ALTER RULE",
+   "words": 135
+  },
+  "sql-alterschema.html": {
+   "sha256": "546b7c4329ea7e674823ac161f77e112e40f79e0ae85cac9d33ddedd40d363c9",
+   "title": "ALTER SCHEMA",
+   "words": 162
+  },
+  "sql-altersequence.html": {
+   "sha256": "b53357c7593502b98b534dd4319a6c27dc48e9cba25a89670cff55dda80bbe3f",
+   "title": "ALTER SEQUENCE",
+   "words": 1087
+  },
+  "sql-alterserver.html": {
+   "sha256": "6d8dfa0211428ad652be9c578f97bcdb6b33aed345da44043ee8b05d92a83839",
+   "title": "ALTER SERVER",
+   "words": 302
+  },
+  "sql-alterstatistics.html": {
+   "sha256": "5de914a8663a1c43099e17193ccd8c1ea09839cc38ef926878ae7a368ce995b0",
+   "title": "ALTER STATISTICS",
+   "words": 298
+  },
+  "sql-altersubscription.html": {
+   "sha256": "a672e8796fb299de5c375e6000b8f04d06b8eaf308497ac4cddb5ba1d8be8167",
+   "title": "ALTER SUBSCRIPTION",
+   "words": 1099
+  },
+  "sql-altersystem.html": {
+   "sha256": "808b19b986e82136513ec5ccd4a583b2c103b883e7e42027edfb95b4c7cf7676",
+   "title": "ALTER SYSTEM",
+   "words": 414
+  },
+  "sql-altertable.html": {
+   "sha256": "d657733ae3aefd03890be93ce427e62b5cf43cabfc76ccd74e156ce8106a7c30",
+   "title": "ALTER TABLE",
+   "words": 8147
+  },
+  "sql-altertablespace.html": {
+   "sha256": "d5e907d34eb6c9f8872dcf338d4454816d4d3fff51a0a5cab95e5b341f253937",
+   "title": "ALTER TABLESPACE",
+   "words": 283
+  },
+  "sql-altertrigger.html": {
+   "sha256": "dfb02dc9d018b5c96bedad8ef8b4a4db4795e75fc3097f116a650504a0530c5c",
+   "title": "ALTER TRIGGER",
+   "words": 294
+  },
+  "sql-altertsconfig.html": {
+   "sha256": "72eb1941a499bc3dde1fb9772474e5007db8de3d26572b82b0f983e98b8965cd",
+   "title": "ALTER TEXT SEARCH CONFIGURATION",
+   "words": 473
+  },
+  "sql-altertsdictionary.html": {
+   "sha256": "04544a6e037a0ed455d3090f1458f38de17f362f3439ef2bc9c6f20a6d87b5f3",
+   "title": "ALTER TEXT SEARCH DICTIONARY",
+   "words": 367
+  },
+  "sql-altertsparser.html": {
+   "sha256": "b585ba4a8188cabd3dca3fb89163af251eba63b4206feafd3e23ab224be4843d",
+   "title": "ALTER TEXT SEARCH PARSER",
+   "words": 131
+  },
+  "sql-altertstemplate.html": {
+   "sha256": "8f56dadccc5a2ea77423919b72b928668d6992145b8a32f4c5b9ba97437f2a8e",
+   "title": "ALTER TEXT SEARCH TEMPLATE",
+   "words": 131
+  },
+  "sql-altertype.html": {
+   "sha256": "08f8f36d82c671b55cbafcc88d0937ab45fb123046f8c117a49e509eab3c1f9e",
+   "title": "ALTER TYPE",
+   "words": 1453
+  },
+  "sql-alteruser.html": {
+   "sha256": "ee71a2405b3d7d36785a29ac7d5038ed231e7e398f8908e5492bc83e4535e033",
+   "title": "ALTER USER",
+   "words": 194
+  },
+  "sql-alterusermapping.html": {
+   "sha256": "3b37ffee0949b07d45d67780c61abdaf4f6e0f0800085a930d4352025d69a23d",
+   "title": "ALTER USER MAPPING",
+   "words": 308
+  },
+  "sql-alterview.html": {
+   "sha256": "bac5402e3f69af78404959d368f88c489467b4196be911e388fe60fbdec6b546",
+   "title": "ALTER VIEW",
+   "words": 565
+  },
+  "sql-analyze.html": {
+   "sha256": "6dfb1421d99c743bb1ab397c80cb4ce63c543e701b5e0e2166437614fbce7bd3",
+   "title": "ANALYZE",
+   "words": 1508
+  },
+  "sql-begin.html": {
+   "sha256": "8a9bfa1a1e4bcb987ce6e8cf1c1ef0533ffee70eed694af3f7fef322ab148f8c",
+   "title": "BEGIN",
+   "words": 372
+  },
+  "sql-call.html": {
+   "sha256": "f4d4ab513b92be5c3200295d151801d55dae8180a4aceee96554fa8dc6118b1b",
+   "title": "CALL",
+   "words": 247
+  },
+  "sql-checkpoint.html": {
+   "sha256": "af4a0d2a5e9b5f63e35beee0802b6501043d3805fcba10399c6c78d6ec2d42ed",
+   "title": "CHECKPOINT",
+   "words": 144
+  },
+  "sql-close.html": {
+   "sha256": "016a97a3f96fb54d8d8b49db0c76bcc40ce366d80fc50b977cdbdab0edce664c",
+   "title": "CLOSE",
+   "words": 218
+  },
+  "sql-cluster.html": {
+   "sha256": "73d8d12cf191b7c52ba9d0292981ee2c11eafb8554894331a829ec3ee48a3f41",
+   "title": "CLUSTER",
+   "words": 925
+  },
+  "sql-commands.html": {
+   "sha256": "0e3aaf0f99bbd50d9a4762f433b8f4a74e754e8f97e05a6900930d38a3e403e6",
+   "title": "SQL Commands",
+   "words": 41
+  },
+  "sql-comment.html": {
+   "sha256": "15d9e3f4dd61320fa218d155c589b80bba5b28ef2e2ff365a761324cbdcf646d",
+   "title": "COMMENT",
+   "words": 1313
+  },
+  "sql-commit-prepared.html": {
+   "sha256": "8cb8149f37e0e01e40533b2fca9e4817445db279274c59a436a34e6bc7c715d4",
+   "title": "COMMIT PREPARED",
+   "words": 176
+  },
+  "sql-commit.html": {
+   "sha256": "7596c5d2f5962c2db8de7139a491a86ba8e097ee0be8d0ce672575abb64b830e",
+   "title": "COMMIT",
+   "words": 172
+  },
+  "sql-copy.html": {
+   "sha256": "0b0c80f513fef0e9ebe7084df34ec1fc8c52d6a81b6f1dacaceed37a828854ad",
+   "title": "COPY",
+   "words": 4879
+  },
+  "sql-create-access-method.html": {
+   "sha256": "02fad752881e6095b8be45a4b460ca80a3b13f1b1d65f2ccb1c697b90f8398fc",
+   "title": "CREATE ACCESS METHOD",
+   "words": 225
+  },
+  "sql-createaggregate.html": {
+   "sha256": "d258dc5463f5a75a74fef73b3997ddd3bcf2088ed0168fee34398c8b01d4725b",
+   "title": "CREATE AGGREGATE",
+   "words": 3675
+  },
+  "sql-createcast.html": {
+   "sha256": "058ee36eab1582fd19d0c6ac2b48b292c9ea9660e7106284a5029e827be54506",
+   "title": "CREATE CAST",
+   "words": 1898
+  },
+  "sql-createcollation.html": {
+   "sha256": "5a8415483911ee736bf6d4d761a88eb823a5b931048398780a381ead52dd2cf4",
+   "title": "CREATE COLLATION",
+   "words": 772
+  },
+  "sql-createconversion.html": {
+   "sha256": "30d794b8b93612542393d5be54092f4bf22d5c5e0924e0aa37199202cf847148",
+   "title": "CREATE CONVERSION",
+   "words": 410
+  },
+  "sql-createdatabase.html": {
+   "sha256": "b83fcc7a59eda8173ebc8d73330d723e76dfd879e636a9690a7e50b99ac774c2",
+   "title": "CREATE DATABASE",
+   "words": 1764
+  },
+  "sql-createdomain.html": {
+   "sha256": "37988c4087ccca9cb94c120805e772ecc36987a1981f39b737f11dd5a54ffcaa",
+   "title": "CREATE DOMAIN",
+   "words": 1034
+  },
+  "sql-createeventtrigger.html": {
+   "sha256": "b5b632c1f2d545201b3b2009e4cbcf70f327048057909e4476e8aaaca7e2f122",
+   "title": "CREATE EVENT TRIGGER",
+   "words": 389
+  },
+  "sql-createextension.html": {
+   "sha256": "18dfb0af1de6d3949c8a5a368e537a1c8bd33dd3d3e641c200f6033a64c08c1d",
+   "title": "CREATE EXTENSION",
+   "words": 875
+  },
+  "sql-createforeigndatawrapper.html": {
+   "sha256": "20ebe97c3860c3aa3fb23428b9400e44d0b4f687816c808aa0ef54fd07da17d8",
+   "title": "CREATE FOREIGN DATA WRAPPER",
+   "words": 487
+  },
+  "sql-createforeigntable.html": {
+   "sha256": "e38278bf0f5032b409f558ed1433c1d161c089cfe94235a5400e1748953c7ad4",
+   "title": "CREATE FOREIGN TABLE",
+   "words": 1697
+  },
+  "sql-createfunction.html": {
+   "sha256": "8d4467de93d533815c90cc7fe3d9a4b842513c82636c263d6d92dd479b6a735e",
+   "title": "CREATE FUNCTION",
+   "words": 3854
+  },
+  "sql-creategroup.html": {
+   "sha256": "0d99ce2eea82e1b48ad802d65e2054518f7909ec816b380e0a53ed9686d5175d",
+   "title": "CREATE GROUP",
+   "words": 133
+  },
+  "sql-createindex.html": {
+   "sha256": "6cd39c7947df29fcc5b57856fca38984df2feb22f855c077c358922cfed1feb8",
+   "title": "CREATE INDEX",
+   "words": 4046
+  },
+  "sql-createlanguage.html": {
+   "sha256": "a8a7e5ba9d9751c660e893cb2dbed46b333879c54244ea881a8e72b55135e53b",
+   "title": "CREATE LANGUAGE",
+   "words": 796
+  },
+  "sql-creatematerializedview.html": {
+   "sha256": "1264016b2e4738409d1fbd0a1a5d8aededb503d444802f14828ef6c32f43a80a",
+   "title": "CREATE MATERIALIZED VIEW",
+   "words": 529
+  },
+  "sql-createopclass.html": {
+   "sha256": "6b79666152496d3ef8edc3446cd644f959d62c77badfca6ac276fbb02de3e7c6",
+   "title": "CREATE OPERATOR CLASS",
+   "words": 1062
+  },
+  "sql-createoperator.html": {
+   "sha256": "eb84f62be7f76a53e64d4c5091f74b915a72aaf89ed0270a5f2cffbca9c3597b",
+   "title": "CREATE OPERATOR",
+   "words": 1053
+  },
+  "sql-createopfamily.html": {
+   "sha256": "dbb95ef1b8756eaf3664b87092c775e4ef152b4740115cc87df49263c55ed7b2",
+   "title": "CREATE OPERATOR FAMILY",
+   "words": 312
+  },
+  "sql-createpolicy.html": {
+   "sha256": "144ac70c611e598ce4cd2fa7bd6bcfa95d74e53ee85fe51ef0fc5171d1ec6007",
+   "title": "CREATE POLICY",
+   "words": 3243
+  },
+  "sql-createprocedure.html": {
+   "sha256": "c781bf0bc24607f6a86624475503c8fe4ef2d7ee9daaabb7b65e27b5bd2dee52",
+   "title": "CREATE PROCEDURE",
+   "words": 1389
+  },
+  "sql-createpublication.html": {
+   "sha256": "ad172b1f247a3b2e7a8328bed66f4616e27c24ff6315b819e60a421dddec06c6",
+   "title": "CREATE PUBLICATION",
+   "words": 1555
+  },
+  "sql-createrole.html": {
+   "sha256": "c8d571396a2dae71a1174873f7044b22e7045b1a77f0448f4f847e45c55c0bee",
+   "title": "CREATE ROLE",
+   "words": 1877
+  },
+  "sql-createrule.html": {
+   "sha256": "607b74c4adc653fffc290e5c5e254c54d4ab14cb3c7f24a5c331f6f1e833465a",
+   "title": "CREATE RULE",
+   "words": 1172
+  },
+  "sql-createschema.html": {
+   "sha256": "c370fc6e497d60dbbf55ef44bc62980821b5be36a99ae9fe440ceb42d6d31049",
+   "title": "CREATE SCHEMA",
+   "words": 706
+  },
+  "sql-createsequence.html": {
+   "sha256": "124e3d18a01d3e169f8b3a404ddae2d9977b17eacf47934db6019ed179bd0ea0",
+   "title": "CREATE SEQUENCE",
+   "words": 1351
+  },
+  "sql-createserver.html": {
+   "sha256": "e8ed05bf0a2ac900d091d31f7040036630619a77953d8c15ea8ca9780afe07e3",
+   "title": "CREATE SERVER",
+   "words": 370
+  },
+  "sql-createstatistics.html": {
+   "sha256": "23cad00f7d23b3c1c6c8814a76edabd05849765ffbd2ad6ca072aa8864feecdf",
+   "title": "CREATE STATISTICS",
+   "words": 1348
+  },
+  "sql-createsubscription.html": {
+   "sha256": "3274db2c2fad57e7f26faaefa5d8ff6da347f655e5996fc129eb6594b31eb001",
+   "title": "CREATE SUBSCRIPTION",
+   "words": 2135
+  },
+  "sql-createtable.html": {
+   "sha256": "21f73c56bc9186340de00bc0330871d3234cef8bfdd533db4a446d3c87ec99a8",
+   "title": "CREATE TABLE",
+   "words": 9915
+  },
+  "sql-createtableas.html": {
+   "sha256": "68fc3ee8d3b5dcc7f81b091a7cdaf9fca43f4382e6d1e82e436196aa57c6e9e0",
+   "title": "CREATE TABLE AS",
+   "words": 920
+  },
+  "sql-createtablespace.html": {
+   "sha256": "db8b0ca2b1d6bda0e5272d83c6338afd08f1e5c1de291970d14e32362fe9e1c6",
+   "title": "CREATE TABLESPACE",
+   "words": 441
+  },
+  "sql-createtransform.html": {
+   "sha256": "41464fb6e4821598bd256e0f4ee10e2a7b53c0617c5085c8a095f488b4894de0",
+   "title": "CREATE TRANSFORM",
+   "words": 646
+  },
+  "sql-createtrigger.html": {
+   "sha256": "ac98a64c530d8b2e32c758548bfc6f68990d469de84add7270fb4e6e23167385",
+   "title": "CREATE TRIGGER",
+   "words": 3203
+  },
+  "sql-createtsconfig.html": {
+   "sha256": "fc665c3fd9cb0e28492c2c3d34d858f50de82fb7d760da8cd9bcd7b24585ca70",
+   "title": "CREATE TEXT SEARCH CONFIGURATION",
+   "words": 264
+  },
+  "sql-createtsdictionary.html": {
+   "sha256": "6654c6e395d7566a19819f84f9b286138295051909e18af68bff907d664a6a55",
+   "title": "CREATE TEXT SEARCH DICTIONARY",
+   "words": 287
+  },
+  "sql-createtsparser.html": {
+   "sha256": "06b98bf8c90b9849da843c9653f71ae99abedaf05156e86de057da13a067ed12",
+   "title": "CREATE TEXT SEARCH PARSER",
+   "words": 328
+  },
+  "sql-createtstemplate.html": {
+   "sha256": "b72473807442909519a0ff079c71855e88638047693ab5bd844ba3ed39048b5c",
+   "title": "CREATE TEXT SEARCH TEMPLATE",
+   "words": 308
+  },
+  "sql-createtype.html": {
+   "sha256": "039152a75a8a16fff9b351ad89a00694f5ab6c4a17d05c2f8382aa9ef5bc73e1",
+   "title": "CREATE TYPE",
+   "words": 4576
+  },
+  "sql-createuser.html": {
+   "sha256": "92843a0da135d6684903c62e10a38de181e0018c9d7e9fcca7b11614da8061ac",
+   "title": "CREATE USER",
+   "words": 170
+  },
+  "sql-createusermapping.html": {
+   "sha256": "dac38015ebf655b13669e19bfd5c3309e269ccecc6f18929fe5d88d38db108ec",
+   "title": "CREATE USER MAPPING",
+   "words": 351
+  },
+  "sql-createview.html": {
+   "sha256": "48bb2eab0632c377b8d6707f6d8b15b518b1705f2db9d2a6eff11113cc78aab7",
+   "title": "CREATE VIEW",
+   "words": 2503
+  },
+  "sql-deallocate.html": {
+   "sha256": "d339d9d17fb4cf421257fe1f74543dc09a28e7f83c1d6584769c9056b77ef524",
+   "title": "DEALLOCATE",
+   "words": 103
+  },
+  "sql-declare.html": {
+   "sha256": "c0892c9b5e8b9a7ebac2fc5553403e6d400114157236be8676cdeb481d2e33d7",
+   "title": "DECLARE",
+   "words": 1471
+  },
+  "sql-delete.html": {
+   "sha256": "a98c5f0d0cb13d336f37fccef814833af9b734cc50c0803ac13c61517b446fa8",
+   "title": "DELETE",
+   "words": 996
+  },
+  "sql-discard.html": {
+   "sha256": "c9892c329f53c4035ef1a9bf0d3b15a394e721b0f58845d410d4c7b22c69c263",
+   "title": "DISCARD",
+   "words": 205
+  },
+  "sql-do.html": {
+   "sha256": "ba194123efe8ccf86deb2928865229085297044bf8699d9618cb11fd1d6da058",
+   "title": "DO",
+   "words": 298
+  },
+  "sql-drop-access-method.html": {
+   "sha256": "5b5bc54e2b6bd262a4c4af5900111b749663597651c31351131ae097994a46d7",
+   "title": "DROP ACCESS METHOD",
+   "words": 152
+  },
+  "sql-drop-owned.html": {
+   "sha256": "2a85c50d76455155fc6837078f6a3b1d2d168d3687b6bf03d821c72f240f6320",
+   "title": "DROP OWNED",
+   "words": 285
+  },
+  "sql-dropaggregate.html": {
+   "sha256": "889880770e17b512bff245cb401a3fa8e8574b2a65fb6da23a24c4de0c28863d",
+   "title": "DROP AGGREGATE",
+   "words": 361
+  },
+  "sql-dropcast.html": {
+   "sha256": "31e8dc4745c8c163293b50d4624adbe6da4816afe16e9d1aaed017b10096008f",
+   "title": "DROP CAST",
+   "words": 161
+  },
+  "sql-dropcollation.html": {
+   "sha256": "64f87b471db1ef2e60422840fefabec2f6543a6a3691df0c5f395a2355d6093a",
+   "title": "DROP COLLATION",
+   "words": 161
+  },
+  "sql-dropconversion.html": {
+   "sha256": "f56f4ff3b2e8ce660f321a92d960ddf990294242bcbce949bdf3e901055fd699",
+   "title": "DROP CONVERSION",
+   "words": 153
+  },
+  "sql-dropdatabase.html": {
+   "sha256": "a39c76524a65c2e3a87cd1b5cac531ece41f4680068d3dc2da431dbc07081aca",
+   "title": "DROP DATABASE",
+   "words": 266
+  },
+  "sql-dropdomain.html": {
+   "sha256": "c0f7eb35b5d3695ea82f9db74adaa1b6fbea51c695e9e2ee5c7126f47d50b697",
+   "title": "DROP DOMAIN",
+   "words": 156
+  },
+  "sql-dropeventtrigger.html": {
+   "sha256": "af1fc0a510221c51126d014c239523c0ecee77516c92d375d9452fd023348403",
+   "title": "DROP EVENT TRIGGER",
+   "words": 159
+  },
+  "sql-dropextension.html": {
+   "sha256": "18e4272f7712e885efc4359b7c4096b08063cbd11c7afcc532f3d213db4d4c7f",
+   "title": "DROP EXTENSION",
+   "words": 222
+  },
+  "sql-dropforeigndatawrapper.html": {
+   "sha256": "33c317d3317e95a247af7b8c3dd8f6a1dc900fb14033ecaa58e47b555a2546b8",
+   "title": "DROP FOREIGN DATA WRAPPER",
+   "words": 182
+  },
+  "sql-dropforeigntable.html": {
+   "sha256": "e2b40278883fe54dbed6ba20aa57636f96d3952776b94a1eddafd687f5dfa467",
+   "title": "DROP FOREIGN TABLE",
+   "words": 189
+  },
+  "sql-dropfunction.html": {
+   "sha256": "31859eaf2f628762eb91497d86968f0fee107aa69fe3df83bb49a6bab917ae2d",
+   "title": "DROP FUNCTION",
+   "words": 419
+  },
+  "sql-dropgroup.html": {
+   "sha256": "b8f505d14e2c43c7fa3ac191bc7c5ca953970f9b0bed0ab2a61524fc99335254",
+   "title": "DROP GROUP",
+   "words": 51
+  },
+  "sql-dropindex.html": {
+   "sha256": "fb69e56b01f52aae14fee405e4f5d1f06a64394e9c640d14f77dc1b1f73df824",
+   "title": "DROP INDEX",
+   "words": 304
+  },
+  "sql-droplanguage.html": {
+   "sha256": "240486596989f064f7d0f37d4a69c9f5bc6bd9cff70512475e26c9dbbf316cd1",
+   "title": "DROP LANGUAGE",
+   "words": 190
+  },
+  "sql-dropmaterializedview.html": {
+   "sha256": "862f416df1b7940b3ec99fda677af31b6352c7ab97404d3fa5baea7ee3468cda",
+   "title": "DROP MATERIALIZED VIEW",
+   "words": 176
+  },
+  "sql-dropopclass.html": {
+   "sha256": "afbde0671577d99809fd2e8f3640acadcca34a1e7fc1123929789f3bfc5ed517",
+   "title": "DROP OPERATOR CLASS",
+   "words": 323
+  },
+  "sql-dropoperator.html": {
+   "sha256": "c12a988ea24c48e503e7069dc7f5a53f50200ef15c8fc748180509b70337f5c9",
+   "title": "DROP OPERATOR",
+   "words": 230
+  },
+  "sql-dropopfamily.html": {
+   "sha256": "78d308e14c548fe90efd9e61523f9e129b0bfcfafa9cca754ecbd68b7b216150",
+   "title": "DROP OPERATOR FAMILY",
+   "words": 270
+  },
+  "sql-droppolicy.html": {
+   "sha256": "113c73a05655bd63758957e2556f7edf44e4bc040e5739bc5c5e5d49127b61d4",
+   "title": "DROP POLICY",
+   "words": 193
+  },
+  "sql-dropprocedure.html": {
+   "sha256": "8242bfb6797c34699f43dfc418cb0227478493451c878294af0c810bd0913917",
+   "title": "DROP PROCEDURE",
+   "words": 625
+  },
+  "sql-droppublication.html": {
+   "sha256": "7b14c4d07e1f10799155bdac2bc62fcf7ca4a5df991a446d772f63b7762bf517",
+   "title": "DROP PUBLICATION",
+   "words": 122
+  },
+  "sql-droprole.html": {
+   "sha256": "5ce1de1efca4911a05b73b45c870e2868d8a8c80ff38f431fc04b9b18745bb08",
+   "title": "DROP ROLE",
+   "words": 282
+  },
+  "sql-droproutine.html": {
+   "sha256": "f1c9db826c977f03c60f3a96330a1a8eabd76947821b6b768da8ddd0a2eac99d",
+   "title": "DROP ROUTINE",
+   "words": 327
+  },
+  "sql-droprule.html": {
+   "sha256": "638aec668dee5379615cc721935d43a33db0d0b98043386752d59cc69602a006",
+   "title": "DROP RULE",
+   "words": 158
+  },
+  "sql-dropschema.html": {
+   "sha256": "fd0ad055b0ede02c2269c054936ddba2aee9ae43d0029542cc253864544f2461",
+   "title": "DROP SCHEMA",
+   "words": 226
+  },
+  "sql-dropsequence.html": {
+   "sha256": "6955675ae317fb9d28617fb569ab13ea67448866ea962720bd6cdd940e1ca45a",
+   "title": "DROP SEQUENCE",
+   "words": 169
+  },
+  "sql-dropserver.html": {
+   "sha256": "265ca205284c024db6a0b891bb947def9fcabc47329727418735bf7eb85ca39b",
+   "title": "DROP SERVER",
+   "words": 165
+  },
+  "sql-dropstatistics.html": {
+   "sha256": "13476e50a137e271fb7995019f2cf0380bf6ac0d66bcc254583ff45558eaa1fd",
+   "title": "DROP STATISTICS",
+   "words": 148
+  },
+  "sql-dropsubscription.html": {
+   "sha256": "ee39d7de0b2c0fcb9d387a88c86b6817e35af5ad5a988fb6ee30b545343b3423",
+   "title": "DROP SUBSCRIPTION",
+   "words": 370
+  },
+  "sql-droptable.html": {
+   "sha256": "f8b7c5f2a688b2ea984da3644ae41c1c86f083a7e3073d3332c973d7d28b420c",
+   "title": "DROP TABLE",
+   "words": 255
+  },
+  "sql-droptablespace.html": {
+   "sha256": "97e6fee21ebf2d785bb24fea4a14bb69545c181d835c7505aee0c38c65276346",
+   "title": "DROP TABLESPACE",
+   "words": 177
+  },
+  "sql-droptransform.html": {
+   "sha256": "f7f0d1cafdb432606c98a8494457c9b2d112b27d1943a3711ee362d91ac12a7c",
+   "title": "DROP TRANSFORM",
+   "words": 184
+  },
+  "sql-droptrigger.html": {
+   "sha256": "d3277b0c0d471fc7f0f6cb6dce5b3d682b32fd3abbc5daee8c10ae088422a181",
+   "title": "DROP TRIGGER",
+   "words": 193
+  },
+  "sql-droptsconfig.html": {
+   "sha256": "490979c6e10648a398cb5ef61c34f08834f9ef3b798e75b651c09ccb6228fa96",
+   "title": "DROP TEXT SEARCH CONFIGURATION",
+   "words": 205
+  },
+  "sql-droptsdictionary.html": {
+   "sha256": "977a97cd049a61c76ab6cadf021768328e2ca72e531b3057fa8ecb56406a0be5",
+   "title": "DROP TEXT SEARCH DICTIONARY",
+   "words": 202
+  },
+  "sql-droptsparser.html": {
+   "sha256": "737d063e94c7e8624ee63523bd586de831ffc07b5f8b21fe69dcebf52fdde2da",
+   "title": "DROP TEXT SEARCH PARSER",
+   "words": 199
+  },
+  "sql-droptstemplate.html": {
+   "sha256": "50c09eac48e82aa6be8d8224480e1992b3ea7ae1fcef7cd0974969732e9cde77",
+   "title": "DROP TEXT SEARCH TEMPLATE",
+   "words": 199
+  },
+  "sql-droptype.html": {
+   "sha256": "9b72c072c671cc1f40372803593cf8bcf31b4c7e5fe4b8a646c46fab721fd1f6",
+   "title": "DROP TYPE",
+   "words": 192
+  },
+  "sql-dropuser.html": {
+   "sha256": "6ddebc10f4b8d47710a421d75ece7f05988c24e82b637e7f1ddfd63f1f14fc00",
+   "title": "DROP USER",
+   "words": 61
+  },
+  "sql-dropusermapping.html": {
+   "sha256": "60f7975db440e1d56a21a06b3518f2477a3486119177b7c6950f4a49f9a2f0db",
+   "title": "DROP USER MAPPING",
+   "words": 207
+  },
+  "sql-dropview.html": {
+   "sha256": "4957808d5c92ff74e874d021bbf2551b9ee1a07ef7682d87e5d44ad5fbbf5e80",
+   "title": "DROP VIEW",
+   "words": 178
+  },
+  "sql-end.html": {
+   "sha256": "beaeb30606c11145598c46410984b7b831a3beb88d02daa24163b6885f26210e",
+   "title": "END",
+   "words": 174
+  },
+  "sql-execute.html": {
+   "sha256": "7664cc26bb1c9bb1cf9111e944d32070fd3ec1802b9af354de536c87f6857636",
+   "title": "EXECUTE",
+   "words": 246
+  },
+  "sql-explain.html": {
+   "sha256": "26e96f9cbdcc5a1ac93e7fbe58c85bd4aa10c2fda24e915a83a3e8810a56e831",
+   "title": "EXPLAIN",
+   "words": 2197
+  },
+  "sql-fetch.html": {
+   "sha256": "659b7fb047617f353848d0057a94b9750f1e1f52b7a2c9403f7f0db7995bf13b",
+   "title": "FETCH",
+   "words": 1050
+  },
+  "sql-grant.html": {
+   "sha256": "dc3912a44c8f0bcb97867ef011a417db8d0dd870487e3a2e6f12e4ec7638c821",
+   "title": "GRANT",
+   "words": 2589
+  },
+  "sql-importforeignschema.html": {
+   "sha256": "5e775f22669d915251a95f718e472f82177577d313453358d114e5c78e340ebf",
+   "title": "IMPORT FOREIGN SCHEMA",
+   "words": 386
+  },
+  "sql-insert.html": {
+   "sha256": "cd496c0138c0b7f7cc20e37c8738aa20b97d496be38ce4372485c730c083493b",
+   "title": "INSERT",
+   "words": 3070
+  },
+  "sql-listen.html": {
+   "sha256": "efbff32bbdb635f983682e87387b4d5d3619bf764f546a308449526f4642761a",
+   "title": "LISTEN",
+   "words": 442
+  },
+  "sql-load.html": {
+   "sha256": "06c23385bf267445c8f18d676f9c97c9c1ec2988884a7a0616f1b47aed3853d3",
+   "title": "LOAD",
+   "words": 190
+  },
+  "sql-lock.html": {
+   "sha256": "1bca8774b90fe2820c2a239e6f9746896f389ecd89f41700247d6ce5754e1b63",
+   "title": "LOCK",
+   "words": 1168
+  },
+  "sql-merge.html": {
+   "sha256": "915566134c20db57a5e8a5642d37c46d23ba30adcefc5364c96c6e8714cd2042",
+   "title": "MERGE",
+   "words": 3122
+  },
+  "sql-move.html": {
+   "sha256": "56cc21df37985c7e1441fae2671e1a0463dac2dd85aafebd15259350d9832b13",
+   "title": "MOVE",
+   "words": 235
+  },
+  "sql-notify.html": {
+   "sha256": "8b3db75720d307cfac94bb786c37e862c830a02bfb0c6952b757d647fa0f374f",
+   "title": "NOTIFY",
+   "words": 1053
+  },
+  "sql-prepare-transaction.html": {
+   "sha256": "ab9ab0fd24191cb1fee6e4dedceae5577c24f8ee1be4ec4439e9ee03fb9ae191",
+   "title": "PREPARE TRANSACTION",
+   "words": 611
+  },
+  "sql-prepare.html": {
+   "sha256": "fda753a63da12ae1e8b669b2416a3e8a32d544164fb21a2e159b7c34cf5b4adb",
+   "title": "PREPARE",
+   "words": 1108
+  },
+  "sql-reassign-owned.html": {
+   "sha256": "879125618696c3a47da42dfeec62d732eccc50254827d16ebf8e66f0e50de2a6",
+   "title": "REASSIGN OWNED",
+   "words": 305
+  },
+  "sql-refreshmaterializedview.html": {
+   "sha256": "29a254c1bb63434119fb11e3e7d70cd1821fa1f24e3e8fac72d7c3db5bcab572",
+   "title": "REFRESH MATERIALIZED VIEW",
+   "words": 407
+  },
+  "sql-reindex.html": {
+   "sha256": "6b8038f4d6413a8c8b994ac3406f62bbfe7e6339503a8c9694246a1325623616",
+   "title": "REINDEX",
+   "words": 2342
+  },
+  "sql-release-savepoint.html": {
+   "sha256": "5a8d1467e9c30c2ea13b5057d755712243277c08f6015c605030ec69f586e811",
+   "title": "RELEASE SAVEPOINT",
+   "words": 386
+  },
+  "sql-reset.html": {
+   "sha256": "eedf944ba97b0f0ddf037b9ed62c0ab888eadf50695a170c07cf236dc2ab01d2",
+   "title": "RESET",
+   "words": 220
+  },
+  "sql-revoke.html": {
+   "sha256": "cc4e1fd22450dafb46e2af0d57e33d06bbf86eb3b07579d4a0615681c3795ed9",
+   "title": "REVOKE",
+   "words": 1716
+  },
+  "sql-rollback-prepared.html": {
+   "sha256": "c0a9ad14e3e50a32b6bb11aae3995d74a058fa50089041e9b6c2d048df129661",
+   "title": "ROLLBACK PREPARED",
+   "words": 181
+  },
+  "sql-rollback-to.html": {
+   "sha256": "c8dd73fe97526e43db5047ba79a78161850a5c0983025a6d7cdf1037246c6cc4",
+   "title": "ROLLBACK TO SAVEPOINT",
+   "words": 402
+  },
+  "sql-rollback.html": {
+   "sha256": "8bd8ede33a0c46fc551a85ff360e67167fa888e27433ad2cc477dcfa88d303ed",
+   "title": "ROLLBACK",
+   "words": 164
+  },
+  "sql-savepoint.html": {
+   "sha256": "6e8e1e068ca8d814d30f47b6aa8082c6a2caded950841f8e9e750294f1831a2e",
+   "title": "SAVEPOINT",
+   "words": 407
+  },
+  "sql-security-label.html": {
+   "sha256": "d8543729ac9ca8a227e4c85a98fdb63189cbfcf9b9f7341eac298e2575725b6a",
+   "title": "SECURITY LABEL",
+   "words": 644
+  },
+  "sql-select.html": {
+   "sha256": "c531943782781f7ea25515e3de28a37a40409ada0db39180313cdbc1e9c6df44",
+   "title": "SELECT",
+   "words": 10637
+  },
+  "sql-selectinto.html": {
+   "sha256": "c99350c2e73c19c15af26522cb5dc5fd21b71754cae644849a5b3e4ec612fd3e",
+   "title": "SELECT INTO",
+   "words": 528
+  },
+  "sql-set-constraints.html": {
+   "sha256": "3ac30299a33380cfc27cc7603092a93d6c7682b5fb90bb26b4b8c894e1844120",
+   "title": "SET CONSTRAINTS",
+   "words": 495
+  },
+  "sql-set-role.html": {
+   "sha256": "48afe9f0806194687ca710b6f4437db1bb6175d21d84eea04e30bbda328a4383",
+   "title": "SET ROLE",
+   "words": 557
+  },
+  "sql-set-session-authorization.html": {
+   "sha256": "5e40f7fc74f1c3e279ec643f87f5b991a387d2fd932476743f142e4c4ca1bd19",
+   "title": "SET SESSION AUTHORIZATION",
+   "words": 368
+  },
+  "sql-set-transaction.html": {
+   "sha256": "328b1155786625a99b4d4f186ccddb18b92b5d88341f322be38b499e80090d15",
+   "title": "SET TRANSACTION",
+   "words": 1013
+  },
+  "sql-set.html": {
+   "sha256": "ab6e8232da567cc6d5097bccf10aec4318e750dd04d80d176b311207ccc886be",
+   "title": "SET",
+   "words": 881
+  },
+  "sql-show.html": {
+   "sha256": "f7eca79e1fe627eb01880b540a3c765d18cb6f5699e0c49efbe5baf28951f894",
+   "title": "SHOW",
+   "words": 281
+  },
+  "sql-start-transaction.html": {
+   "sha256": "8b4bfa82c3add313be2b6a901c829cccf507196cc4c781bf32981f61de1b616e",
+   "title": "START TRANSACTION",
+   "words": 219
+  },
+  "sql-syntax-calling-funcs.html": {
+   "sha256": "f6ee71b33b0564729b6e3091924267267ae12b43ca30f053e14aa9abf201d6cf",
+   "title": "Calling Functions #",
+   "words": 653
+  },
+  "sql-truncate.html": {
+   "sha256": "c431fd95091e4bd40b220621b265b54bd4eab3b10d33a5bc8b0883594b58ba55",
+   "title": "TRUNCATE",
+   "words": 792
+  },
+  "sql-unlisten.html": {
+   "sha256": "bffffef516c111c60505e6a126918bc7651c12b3c998c96404e49d1670dcf443",
+   "title": "UNLISTEN",
+   "words": 198
+  },
+  "sql-update.html": {
+   "sha256": "1e02b11caca2bcdb9c6c64b037945d469d725d200a4e04ee3bab710ab92eab30",
+   "title": "UPDATE",
+   "words": 2205
+  },
+  "sql-vacuum.html": {
+   "sha256": "0010f227695fda05f6520d1b6022435faef77f1204197bebe54914318edffb9a",
+   "title": "VACUUM",
+   "words": 2203
+  },
+  "sql-values.html": {
+   "sha256": "96b6fcdfabed43545e306e4cdf97df748f69694bb61a6170e474f7464ea43c02",
+   "title": "VALUES",
+   "words": 798
+  },
+  "sql.html": {
+   "sha256": "b244360f1fb409d9677a48d543c76d99c317e2c459e070ecced1b77f29a0070e",
+   "title": "Part\u00a0II.\u00a0The SQL Language",
+   "words": 196
+  },
+  "textsearch-limitations.html": {
+   "sha256": "2f4478fa725cbc700ec0d06d910fab0c4cd63dca640a4a69a3573ade4bf5a791",
+   "title": "Limitations #",
+   "words": 140
+  },
+  "transaction-iso.html": {
+   "sha256": "3c144f1e93c48c1c6361bdad9d702860ecba858709d6c451df1969a580741546",
+   "title": "Transaction Isolation #",
+   "words": 3735
+  },
+  "typeconv-select.html": {
+   "sha256": "1359e7ebddfdfef2fbeb175500b84b1eeb62f3e99c33f70ca93c10b95ea9e572",
+   "title": "`SELECT` Output Columns #",
+   "words": 185
+  },
+  "using-explain.html": {
+   "sha256": "f4554d2ba9bc31a3fa501abbe1d33c9d699ffefe8dd9304e90ec1d4ce44aacee",
+   "title": "Using `EXPLAIN` #",
+   "words": 5945
+  },
+  "wal-async-commit.html": {
+   "sha256": "2d1c96eb135b6d79917f53a7f2616276a2541a01bdd7527961210f959e69e365",
+   "title": "Asynchronous Commit #",
+   "words": 804
+  },
+  "wal-configuration.html": {
+   "sha256": "1bf98a44d2dd8a68b5c1e49b7a0823a8bf0eb9e7b76d1d4e8e588ddf048130fa",
+   "title": "WAL Configuration #",
+   "words": 2625
+  },
+  "wal-internals.html": {
+   "sha256": "ba2802d37cd9dfa81b46718f397fda832e82fcd73f3e469e902d5b5c7ae5207c",
+   "title": "WAL Internals #",
+   "words": 547
+  },
+  "wal-intro.html": {
+   "sha256": "7f49bb8d5645bddd6fb9fca1c19dbf0cf0c1b770a39d5b9d89417eb02cd74c9c",
+   "title": "Write-Ahead Logging (WAL) #",
+   "words": 412
+  },
+  "wal-reliability.html": {
+   "sha256": "01463b9b0706212bad43b930ba8cff2f1c562b8d1625491545583d106f86260d",
+   "title": "Reliability #",
+   "words": 1257
+  },
+  "wal.html": {
+   "sha256": "59c400c64e9f6c82b4dbd3aa83e9935de0563a4ff286a50d96ed8fbb432b4f97",
+   "title": "Chapter\u00a028.\u00a0Reliability and the Write-Ahead Log",
+   "words": 24
+  },
+  "warm-standby-failover.html": {
+   "sha256": "034de10bbf3439c15f008ed9bc7174ee7d76b730cb452c70fd14ff1b9f358cb6",
+   "title": "Failover #",
+   "words": 534
+  },
+  "warm-standby.html": {
+   "sha256": "c97b08363b3e24df9b4734248940bb7975881cf5a9a974a42036859eaf3bca49",
+   "title": "Log-Shipping Standby Servers #",
+   "words": 5020
+  }
+ },
+ "total_words": 338181
+}

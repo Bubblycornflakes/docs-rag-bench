@@ -1,0 +1,37 @@
+[project]
+name = "docs-rag-bench"
+version = "0.1.0"
+description = "A small, local RAG system over PostgreSQL documentation, with a labelled question set, retrieval metrics, hybrid search, cross-encoder re-ranking and failure analysis."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=2.1",
+  "faiss-cpu>=1.9",
+  "sentence-transformers>=3.3",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.3",
+  "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/docsragbench"]
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests", "scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: needs a model download or the full corpus"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = ["E741"]

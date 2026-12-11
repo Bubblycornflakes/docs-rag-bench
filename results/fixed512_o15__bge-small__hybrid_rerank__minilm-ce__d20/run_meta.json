@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-11T11:16:05+00:00",
+ "python": "3.13.12",
+ "machine": "Darwin arm64",
+ "git_commit": null,
+ "libraries": {
+  "numpy": "2.5.5",
+  "faiss-cpu": "1.16.1",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.15.0"
+ },
+ "n_chunks": 1153
+}
